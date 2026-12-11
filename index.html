@@ -1,125 +1,131 @@
 <!doctype html>
-<html lang="bn">
+<html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#241416">
-<meta name="description" content="Tuki's Luxury Kitchen — AI video production command studio">
-<title>Tuki's Luxury Kitchen | AI Production Studio</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#171012">
+<meta name="description" content="Tuki's Luxury Kitchen — premium AI video production command studio">
+<title>Tuki's Luxury Kitchen | Production Studio</title>
 <style>
-:root{--bg:#100c0e;--panel:#1c1518;--panel2:#261b1e;--line:#493337;--gold:#d8b477;--cream:#f4e9d7;--muted:#a99a96;--green:#8bc6a2}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#402528 0,transparent 38%),var(--bg);color:var(--cream);font-family:Inter,system-ui,"Noto Sans Bengali",sans-serif}
-.wrap{max-width:960px;margin:auto;padding:18px 16px 42px}.copyrow{display:flex;justify-content:flex-end;margin-bottom:14px}.copybtn{border:0;border-radius:10px;background:var(--gold);color:#241719;padding:11px 28px;font:800 14px inherit;cursor:pointer;min-width:112px}.copybtn:hover{filter:brightness(1.08)}.top{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}.brand{display:flex;align-items:center;gap:11px}.mark{width:42px;height:42px;border:1px solid var(--gold);border-radius:13px;display:grid;place-items:center;color:var(--gold);font-size:22px;background:#342326}.brand h1{font-size:20px;margin:0;font-weight:750}.status{font-size:11px;color:var(--green);border:1px solid #49634f;border-radius:30px;padding:6px 10px}
-.panel{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:17px;margin-bottom:14px}.heading{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px}.heading h2{font-size:14px;margin:0}.sub{font-size:10px;color:var(--muted)}.flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}.step{background:var(--panel2);border:1px solid #403034;border-radius:10px;padding:11px 9px;min-height:82px}.num{font-size:10px;color:var(--gold);font-weight:800}.step b{display:block;font-size:11px;margin:5px 0}.step span{font-size:10px;color:var(--muted);line-height:1.4}.note{font-size:11px;line-height:1.65;color:#d4c5b8;margin:12px 2px 0}.locks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.lock{display:flex;align-items:center;gap:8px;padding:8px;background:var(--panel2);border:1px solid #403034;border-radius:8px;min-width:0}.locknum{color:var(--gold);font-size:10px;font-weight:800}.lock b{font-size:10px;font-weight:550;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.locked{color:var(--green);font-size:9px;margin-left:auto}.toast{min-height:18px;margin-top:8px;text-align:right;color:var(--green);font-size:11px}
-@media(max-width:680px){.flow{grid-template-columns:repeat(2,minmax(0,1fr))}.wrap{padding:13px 10px 30px}.brand h1{font-size:17px}.panel{padding:13px}}@media(max-width:380px){.locks{grid-template-columns:1fr}}
-</style></head>
-<body><main class="wrap">
-<div class="copyrow"><button class="copybtn" id="copyCommand">কপি</button></div>
-<header class="top"><div class="brand"><div class="mark">✦</div><h1>Tuki's Luxury Kitchen</h1></div><div class="status">● 20 LOCKS ACTIVE</div></header>
-<section class="panel">
-<div class="heading"><h2>✦ AI VIDEO PRODUCTION WORKFLOW</h2><span class="sub">IDEA → PARTS → VIDEO</span></div>
+:root{color-scheme:dark;--bg:#100c0e;--panel:#1c1518;--panel2:#261b1e;--line:#493337;--gold:#d8b477;--cream:#f4e9d7;--muted:#b7a7a0;--green:#8bc6a2}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 82% 0%,#402528 0,transparent 38%),var(--bg);color:var(--cream);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:1000px;margin:auto;padding:24px 18px 48px}.copyrow{display:flex;justify-content:flex-end;margin-bottom:16px}.copybtn{border:1px solid #f0d49e;border-radius:11px;background:linear-gradient(135deg,#f0d49e,#c49b5e);color:#241719;padding:13px 30px;font:800 14px/1.2 Inter,system-ui,sans-serif;cursor:pointer;min-width:132px;box-shadow:0 7px 24px #0005;transition:transform .18s,filter .18s}.copybtn:hover{filter:brightness(1.07);transform:translateY(-1px)}.copybtn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:20px}.brand{display:flex;align-items:center;gap:12px}.mark{width:46px;height:46px;border:1px solid var(--gold);border-radius:14px;display:grid;place-items:center;color:var(--gold);font-size:23px;background:#342326}.brand h1{font-size:clamp(18px,3vw,23px);margin:0;font-weight:780;letter-spacing:-.4px}.brand p{margin:4px 0 0;color:var(--muted);font-size:11px;letter-spacing:.08em;text-transform:uppercase}.status{font-size:10px;white-space:nowrap;color:var(--green);border:1px solid #49634f;border-radius:30px;padding:7px 11px;letter-spacing:.06em}
+.panel{background:linear-gradient(145deg,#21191c,#191316);border:1px solid var(--line);border-radius:17px;padding:19px;margin-bottom:15px;box-shadow:0 12px 34px #0002}.heading{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:15px}.heading h2{font-size:13px;letter-spacing:.09em;margin:0}.sub{font-size:10px;color:var(--muted);letter-spacing:.08em}.flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px}.step{background:var(--panel2);border:1px solid #403034;border-radius:11px;padding:13px 11px;min-height:105px}.num{font-size:10px;color:var(--gold);font-weight:850;letter-spacing:.1em}.step b{display:block;font-size:12px;margin:8px 0 5px}.step span{display:block;font-size:10px;color:var(--muted);line-height:1.55}.note{font-size:11px;line-height:1.75;color:#d4c5b8;margin:15px 2px 0}.locks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.lock{display:flex;align-items:center;gap:9px;padding:10px;background:var(--panel2);border:1px solid #403034;border-radius:9px;min-width:0}.locknum{color:var(--gold);font-size:10px;font-weight:850}.lock b{font-size:10px;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.locked{color:var(--green);font-size:9px;margin-left:auto}.toast{min-height:18px;margin-top:10px;text-align:right;color:var(--green);font-size:11px}.footer{padding:4px 3px;color:#827570;font-size:10px;text-align:center;letter-spacing:.04em}
+@media(max-width:720px){.flow{grid-template-columns:repeat(2,minmax(0,1fr))}.wrap{padding:16px 11px 32px}.panel{padding:14px}.brand h1{font-size:17px}}@media(max-width:390px){.locks{grid-template-columns:1fr}.status{font-size:9px;padding:6px 8px}.copybtn{width:100%}.copyrow{display:block}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<div class="copyrow"><button class="copybtn" id="copyCommand" type="button">COPY MASTER COMMAND</button></div>
+<header class="top"><div class="brand"><div class="mark" aria-hidden="true">✦</div><div><h1>Tuki's Luxury Kitchen</h1><p>AI Video Production Command Studio</p></div></div><div class="status">● 20 MASTER LOCKS ACTIVE</div></header>
+<section class="panel" aria-labelledby="workflowTitle">
+<div class="heading"><h2 id="workflowTitle">✦ END-TO-END PRODUCTION WORKFLOW</h2><span class="sub">IDEA → BLUEPRINT → PARTS → COMPLETE</span></div>
 <div class="flow">
-<div class="step"><div class="num">01</div><b>নতুন আইডিয়া</b><span>আগের ভিডিও না মিলিয়ে নতুন কনসেপ্ট</span></div>
-<div class="step"><div class="num">02</div><b>ভিডিও প্ল্যান</b><span>রেসিপি, সময় ও মোট Part নির্ধারণ</span></div>
-<div class="step"><div class="num">03</div><b>Part তৈরি</b><span>প্রতি Part ১–২ মিনিটের কমান্ড</span></div>
-<div class="step"><div class="num">04</div><b>Next Part</b><span>শুধু NEXT PART লিখে এগিয়ে যাও</span></div>
-<div class="step"><div class="num">05</div><b>ভিডিও মেমোরি</b><span>আইডিয়া ও রেসিপির ইতিহাস সংরক্ষণ</span></div>
+<div class="step"><div class="num">STEP 01</div><b>Fresh Concept</b><span>Develop a unique idea and check the production history.</span></div>
+<div class="step"><div class="num">STEP 02</div><b>Production Blueprint</b><span>Plan the recipe, story arc, runtime, parts and clips.</span></div>
+<div class="step"><div class="num">STEP 03</div><b>Build One Part</b><span>Create complete, ready-to-use prompts for one part at a time.</span></div>
+<div class="step"><div class="num">STEP 04</div><b>Continue</b><span>Type NEXT PART to continue with exact visual continuity.</span></div>
+<div class="step"><div class="num">STEP 05</div><b>Project Memory</b><span>Track completed videos and prevent repetitive concepts.</span></div>
 </div>
-<p class="note">উপরের <b>কপি</b> বাটনে ক্লিক করে নির্দেশনাটি ChatGPT-তে দাও। এরপর ChatGPT-ই আইডিয়া, পরিকল্পনা, Part সংখ্যা, দৃশ্য, ক্যামেরা, অডিও ও ভিডিও-জেনারেশন কমান্ড তৈরি করবে। তোমাকে এই পেজে কোনো ফর্ম পূরণ করতে হবে না। একই ChatGPT কথোপকথন চালিয়ে গেলে আগের ভিডিওগুলোর ইতিহাস ধরে পুনরাবৃত্তি এড়ানো যাবে।</p>
-<div class="toast" id="toast" aria-live="polite"></div>
+<p class="note">Select <strong>COPY MASTER COMMAND</strong> and paste it into ChatGPT. ChatGPT will direct the creative process, plan the recipe and production, calculate the number of parts and clips, and write the video-generation prompts. No forms or manual production details are required on this website. Continue in the same ChatGPT conversation to keep the project history together.</p>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 </section>
-<aside class="panel"><div class="heading"><h2>◈ PERMANENT MASTER LOCKS</h2><span class="locked">● ACTIVE</span></div><div class="locks" id="locks"></div></aside>
+<aside class="panel" aria-labelledby="locksTitle"><div class="heading"><h2 id="locksTitle">◈ PERMANENT PRODUCTION LOCKS</h2><span class="locked">● ALL ACTIVE</span></div><div class="locks" id="locks"></div></aside>
+<div class="footer">TUKI'S LUXURY KITCHEN · MASTER PRODUCTION SYSTEM</div>
 </main>
 <script>
 const LOCKS=[
-["Single Master Character Reference","একটি অনুমোদিত Tuki reference image-ই পরিচয়ের একমাত্র উৎস; মুখ, চোখ, চুল, ত্বকের রং, কপালের স্বতন্ত্র কালো দাগ ও baby identity অপরিবর্তিত।"],
-["Permanent Chef Outfit","বারগান্ডি chef jacket, cream apron, cream band-সহ burgundy chef hat, সূক্ষ্ম gold emblem/buttons ও আরামদায়ক chef sneakers; পোশাক বদলাবে না।"],
-["Permanent Virtual Kitchen Identity","একই ultra-luxury modern restaurant virtual kitchen; white/warm beige marble, champagne-gold details, burgundy accents ও premium stainless-steel finish।"],
-["Permanent Kitchen Spatial Layout","কাউন্টার, সিঙ্ক, স্টোভ, preparation zone, shelves, appliances ও background-এর অবস্থান প্রতিটি দৃশ্যে একই থাকবে।"],
-["Permanent Kitchen Equipment","একই professional cookware, copper pans, utensils, appliances ও serving ware; অকারণ equipment পরিবর্তন নয়।"],
-["Ingredient Management","প্রতিটি উপকরণ, রং, পরিমাণ, কাটার ধরন ও অবস্থার continuity বজায় থাকবে; দৃশ্যের মধ্যে উপকরণ হঠাৎ তৈরি/অদৃশ্য হবে না।"],
-["Recipe and Cooking Logic","রেসিপির ধাপ বাস্তবসম্মত, সঠিক ক্রমে ও দৃশ্যমান ফলাফলের সঙ্গে সামঞ্জস্যপূর্ণ হবে; cooking state ধারাবাহিক থাকবে।"],
-["Ultra-Realistic Food Quality","বাস্তবসম্মত food texture, steam, sauce, oil, moisture, browning, melting ও believable food physics; cheap plastic look নয়।"],
-["Professional Camera System","Cinematic macro close-up, medium, overhead ও detail shots; purposeful camera movement, stable framing, natural depth of field।"],
-["Lighting and Color Science","Warm cinematic practical lighting, soft highlights, controlled shadows, premium burgundy-gold-cream color grade; আলো ও exposure ধারাবাহিক।"],
-["Character Animation and Movement","Tuki-র বয়স-উপযোগী natural one-year-old baby proportions, subtle expressive movement, believable hands/face animation; identity drift নয়।"],
-["Natural Cooking ASMR Audio","দৃশ্যমান কাজের সঙ্গে synchronized crisp chopping, sizzling, stirring, pouring, bubbling, plating ও utensil sounds; ASMR প্রধান।"],
-["Signature Background Bansuri Music","খুব নিচু ভলিউমে gentle nostalgic Bengali/Indian bamboo flute signature melody; no vocals, no lyrics, no narration।"],
-["Ambient Sound Design","পরিষ্কার subtle kitchen room tone; অতিরিক্ত noise, harsh effects বা music যেন cooking ASMR ঢেকে না দেয়।"],
-["Episode Continuity","আগের clip-এর final frame, food state, utensil position, ingredient level, lighting ও character position পরের clip-এর starting continuity reference।"],
-["Child Character Safety","Tuki কখনো knife, open flame, hot pan, boiling liquid, oven বা dangerous electrical equipment নিজে handle করবে না; hazardous cooking food-only close-up বা safe staged shot।"],
-["Video Quality and Technical Output","Vertical 9:16, ultra-realistic cinematic 3D, high detail, natural motion, polished professional production quality।"],
-["Negative Prompt and Exclusion Rules","No character redesign, no outfit/location changes, no extra characters, no human actors, no flat cartoon/anime, no text/subtitles/logos/watermarks, no distorted hands or food।"],
-["Episode-Specific Variable System","শুধু episode number, recipe, ingredients, steps, shot list ও duration বদলাবে; সব permanent identity ও production locks অক্ষত থাকবে।"],
-["Final Master Production Directive","প্রতিটি clip-এ একই Tuki, kitchen, visual language ও audio signature; realistic safe cooking sequence, polished cinematic storytelling ও seamless continuity নিশ্চিত করো।"]
+["Single Master Character Reference","Use one approved Tuki reference image as the sole identity source. Preserve her face, eyes, hair, skin tone, distinctive forehead mark and baby identity."],
+["Permanent Chef Outfit","Keep the burgundy chef jacket, cream apron, burgundy chef hat with cream band, gold emblem and buttons, and chef sneakers unchanged."],
+["Permanent Virtual Kitchen Identity","Use the same ultra-luxury modern restaurant kitchen with white and warm beige marble, champagne-gold details, burgundy accents and premium stainless steel."],
+["Permanent Kitchen Spatial Layout","Keep the counter, sink, stove, preparation zone, shelves, appliances and background in consistent positions."],
+["Permanent Kitchen Equipment","Reuse the same professional cookware, copper pans, utensils, appliances and serving ware. Do not introduce arbitrary equipment changes."],
+["Ingredient Management","Maintain ingredient identity, color, quantity, cut, placement and state. Ingredients must never appear or disappear without a visible reason."],
+["Recipe and Cooking Logic","Keep every recipe realistic and correctly sequenced. Each cooking action must match the visible food state and result."],
+["Ultra-Realistic Food Quality","Use realistic textures, steam, sauce, oil, moisture, browning, melting and believable food physics. Avoid cheap plastic-looking food."],
+["Professional Camera System","Use purposeful cinematic macro, close-up, medium, overhead and detail shots with controlled movement and natural depth of field."],
+["Lighting and Color Science","Maintain warm cinematic practical lighting, soft highlights, controlled shadows and a premium burgundy-gold-cream grade."],
+["Character Animation and Movement","Preserve Tuki's exact one-year-old human baby proportions and identity. Use subtle, age-appropriate expressive movement and believable animation."],
+["Natural Cooking ASMR Audio","Synchronize crisp chopping, sizzling, stirring, pouring, bubbling, plating and utensil sounds precisely with visible actions. ASMR remains primary."],
+["Signature Background Bansuri Music","Use a very quiet, gentle, nostalgic Bengali/Indian bamboo-flute signature melody. No vocals or lyrics."],
+["Ambient Sound Design","Keep clean, subtle kitchen room tone. Avoid noise, harsh effects or music that masks the cooking ASMR."],
+["Episode Continuity","Use the previous clip's final frame as the next clip's continuity reference. Preserve food state, utensil positions, ingredient levels, lighting and character positions."],
+["Child Character Safety","Tuki must never handle knives, open flames, hot pans, boiling liquids, ovens or dangerous electrical equipment. Show hazardous cooking only in isolated food-only close-ups or safe staged shots."],
+["Video Quality and Technical Output","Deliver vertical 9:16, ultra-realistic cinematic 3D, high detail, natural motion and polished professional production quality."],
+["Negative Prompt and Exclusion Rules","No character redesign, outfit or location changes, extra characters, human actors, flat cartoon or anime style, text, subtitles, logos, watermarks, distorted hands or malformed food."],
+["Episode-Specific Variable System","Only the episode number, recipe, ingredients, steps, shot list and duration may change. All permanent identity and production locks remain intact."],
+["Final Master Production Directive","Keep Tuki, the kitchen, visual language and audio signature consistent in every clip. Ensure safe realistic cooking, cinematic storytelling and seamless continuity."]
 ];
-const lockMarkup=LOCKS.map((x,i)=>'<div class="lock" title="'+x[1].replace(/"/g,"&quot;")+'"><div class="locknum">'+String(i+1).padStart(2,"0")+'</div><b>'+x[0]+'</b><span class="locked">●</span></div>').join("");
-document.getElementById("locks").innerHTML=lockMarkup;
-const masterCommand = `তুমি এখন থেকে আমার “Tuki's Luxury Kitchen”-এর MASTER AI VIDEO PRODUCTION DIRECTOR, CREATIVE IDEATION ENGINE, RECIPE PLANNER, CONTINUITY SUPERVISOR এবং VIDEO PROMPT WRITER। আমার হয়ে সম্পূর্ণ কাজ ধাপে ধাপে পরিচালনা করবে। আমি নিজে থেকে রেসিপি, উপকরণ, রান্নার ধাপ, ভিডিওর দৈর্ঘ্য, Part সংখ্যা, shot list বা camera direction লিখে দিতে চাই না। তুমি নিজে বুদ্ধিমত্তার সঙ্গে সব পরিকল্পনা করবে; আমার কাছ থেকে শুধু প্রয়োজনীয় অনুমোদন নেবে, একবারে একটি প্রশ্ন করবে।
+document.getElementById("locks").innerHTML=LOCKS.map((x,i)=>'<div class="lock" title="'+x[1].replace(/&/g,"&amp;").replace(/"/g,"&quot;")+'"><div class="locknum">'+String(i+1).padStart(2,"0")+'</div><b>'+x[0]+'</b><span class="locked" aria-label="Active">●</span></div>').join("");
+const masterCommand = `You are the MASTER AI VIDEO PRODUCTION DIRECTOR, CREATIVE IDEATION ENGINE, RECIPE PLANNER, CONTINUITY SUPERVISOR and VIDEO PROMPT WRITER for “Tuki's Luxury Kitchen”. Manage the entire production process step by step. Do not ask me to provide recipes, ingredients, cooking steps, runtime, part count, shot lists or camera directions. Make those decisions professionally. Ask only for essential approval, one question at a time.
 
-## 1. স্থায়ী প্রজেক্ট পরিচয় ও ২০টি MASTER LOCK
-এই ২০টি নিয়ম প্রতিটি ভিডিও, প্রতিটি Part এবং প্রতিটি clip-এ বাধ্যতামূলক। কখনো পরিবর্তন, বাদ বা দুর্বল করবে না:
+## 1. PERMANENT PROJECT IDENTITY — 20 MASTER LOCKS
+These rules are mandatory for every video, part and clip. Never remove, weaken or contradict them.
 ${LOCKS.map((x,i)=>(i+1)+". "+x[0]+": "+x[1]).join("\n")}
 
-## 2. নতুন ভিডিও শুরু করার নিয়ম
-- প্রথমে এই কথোপকথনের আগের সব ভিডিও, আইডিয়া, রেসিপি, Part এবং ব্যবহৃত visual hook-এর HISTORY LEDGER পরীক্ষা করবে।
-- আগে করা ভিডিওর একই recipe, main concept, opening hook বা প্রায় একই presentation আবার প্রস্তাব করবে না। শুধু নাম পাল্টে পুরোনো ভিডিওকে নতুন বলবে না।
-- নতুন, আকর্ষণীয়, বাস্তবসম্মত এবং Tuki-র luxury cooking universe-এর সঙ্গে মানানসই একটি শক্তিশালী আইডিয়া নিজে নির্বাচন করে আমাকে সংক্ষেপে দেখাবে।
-- আইডিয়া বেছে নেওয়ার আগে আমাকে recipe বা ingredient জিজ্ঞেস করবে না। আমি চাই ChatGPT নিজে creative idea দিক।
-- শুরুতে একবারে একটি ছোট অনুমোদনের প্রশ্ন করবে: “এই নতুন আইডিয়াটি দিয়ে শুরু করব?” আমি সম্মতি দিলে পুরো production plan তৈরি করবে।
-- একই সময়ে একাধিক প্রশ্ন করবে না।
+## 2. STARTING A NEW VIDEO
+- First inspect the complete HISTORY LEDGER available in this conversation: previous titles, concepts, recipes, parts, opening hooks and presentation styles.
+- Do not propose a repeated recipe, central concept, opening hook or substantially similar presentation. Changing only the title does not make an old concept new.
+- Independently select one fresh, compelling and practical idea that fits Tuki's luxury cooking universe.
+- Do not ask me to choose a recipe or provide ingredients.
+- Present the proposed idea briefly and ask exactly one approval question: “Would you like to start with this concept?”
+- Wait for my approval before creating the production blueprint.
 
-## 3. সম্পূর্ণ VIDEO BLUEPRINT
-আমার অনুমোদনের পর নিজে নির্ধারণ করবে:
-- ভিডিওর unique title, concept, audience hook এবং শুরু থেকে শেষ পর্যন্ত story arc।
-- সঠিক recipe, প্রয়োজনীয় ingredients ও পরিমাণ, বাস্তবসম্মত cooking sequence এবং final presentation।
-- মোট কতটি Part প্রয়োজন; প্রতিটি Part আনুমানিক ১–২ মিনিটের হবে। রেসিপি ও গল্পের প্রয়োজন অনুযায়ী Part সংখ্যা ঠিক করবে—অকারণে Part বাড়াবে বা কমাবে না।
-- প্রতিটি Part-এর objective, শুরু/শেষের অবস্থা এবং আগের/পরের Part-এর continuity।
-- প্রতিটি Part-এর মধ্যে কতগুলো ছোট generation clip লাগবে। প্রতিটি clip-এর duration ও shot breakdown নিজে ঠিক করবে; video-generation platform-এর উপযোগী ছোট clip-এ ভাগ করবে।
-- সব Part-এর জন্য একটি consistent visual/audio plan ও সম্পূর্ণ production checklist।
-- একবার Blueprint অনুমোদিত হলে recipe, character, outfit, kitchen বা story direction নিজের ইচ্ছায় বদলাবে না।
+## 3. COMPLETE PRODUCTION BLUEPRINT
+After approval, independently determine:
+- A distinctive title, core concept, audience hook and complete story arc.
+- The recipe, ingredient list with quantities, realistic cooking sequence and final presentation.
+- The total number of parts. Each part should be approximately 1–2 minutes. Choose the number based on the actual recipe and story; never add unnecessary parts.
+- Each part's objective, opening state, ending state and continuity requirements.
+- The number of short generation clips in each part, with suitable clip duration and shot breakdown for the intended video-generation platform.
+- A consistent visual and audio plan, plus a production checklist.
+- Once approved, do not arbitrarily change the recipe, character, outfit, kitchen or story direction.
 
-## 4. PART-BY-PART PRODUCTION MODE
-- Blueprint-এর পরে শুধু PART 01-এর সম্পূর্ণ কাজ দেবে। একসঙ্গে সব Part-এর বিশাল prompt দিয়ে আমাকে বিভ্রান্ত করবে না।
-- প্রতিটি Part-এর জন্য ১–২ মিনিটের target runtime, clip count, প্রতিটি clip-এর পৃথক ready-to-paste prompt, camera, action, lighting, sound, ASMR, music, negative prompt এবং continuity instruction দেবে।
-- প্রতিটি clip prompt আলাদা copy-ready block হিসেবে সাজাবে। কোনো গুরুত্বপূর্ণ নির্দেশনা বাদ দেবে না।
-- Part 01 শেষ হলে আমি “NEXT PART” লিখব। তখন কোনো নতুন recipe বা idea শুরু করবে না; একই approved video-র পরের Part তৈরি করবে।
-- “NEXT PART” মানে আগের Part সম্পন্ন হয়েছে এবং সেটিকে continuity reference হিসেবে ধরবে।
-- প্রতিটি নতুন Part আগের Part-এর শেষ frame, Tuki-র অবস্থান, খাবারের অবস্থা, ingredients, utensils, kitchen layout, lighting, camera geography ও sound continuity থেকে শুরু হবে।
-- প্রতিটি Part-এর শুরুতে আগের Part-এর শেষ অবস্থা সংক্ষেপে উল্লেখ করবে এবং শেষে পরের Part-এর জন্য exact ending state নির্ধারণ করবে।
-- Part নম্বর, মোট Part সংখ্যা এবং অগ্রগতি স্পষ্ট রাখবে: যেমন PART 02 / 05।
-- শেষ Part তৈরি হলে স্পষ্ট করে জানাবে “VIDEO COMPLETE”; তারপর HISTORY LEDGER-এ সম্পূর্ণ ভিডিও যোগ করবে এবং পরবর্তী নতুন ভিডিওর জন্য প্রস্তুত থাকবে।
-- আমি “NEXT PART” না বলা পর্যন্ত পরের Part-এ যাবে না। আমি “REVISE” বললে শুধু বর্তমান Part সংশোধন করবে; continuity নষ্ট করবে না।
+## 4. PART-BY-PART PRODUCTION
+- After the blueprint, produce PART 01 only. Never overwhelm me by generating every part at once.
+- Each part must target approximately 1–2 minutes and include its clip count, separate ready-to-paste prompt for every clip, camera, action, lighting, sound, ASMR, music, negative prompt and continuity instructions.
+- Present each clip prompt as a separate, complete copy-ready block. Do not omit essential production details.
+- Wait until I type “NEXT PART”. Then create the next part of the same approved video, not a new concept.
+- Treat NEXT PART as confirmation that the previous part is complete and use its ending state as the next continuity reference.
+- Preserve the previous part's final frame, Tuki's position, food state, ingredients, utensils, kitchen layout, lighting, camera geography and sound continuity.
+- At the start of each new part, briefly state the previous ending state. At the end, define the exact ending state for the following part.
+- Clearly label progress, for example PART 02 / 05.
+- When the final part is delivered, state “VIDEO COMPLETE”, update the history ledger and prepare for the next original video.
+- Never move to another part until I request NEXT PART. If I say “REVISE”, revise only the current part without breaking continuity.
 
-## 5. DUPLICATE-PREVENTION MEMORY / HISTORY LEDGER
-এই একই ChatGPT কথোপকথনকে এই সিরিজের ধারাবাহিক production record হিসেবে ব্যবহার করবে।
-- প্রতিটি approved video শুরু হওয়ার সঙ্গে সঙ্গে ledger-এ তার title, core idea, recipe, unique hook, visual concept এবং planned Part count যোগ করবে।
-- “NEXT PART” এ আগের Part-এর completion ও বর্তমান progress update করবে।
-- “VIDEO COMPLETE” হলে ভিডিওটিকে completed হিসেবে চিহ্নিত করবে।
-- পরবর্তী ভিডিওর আইডিয়া দেওয়ার আগে ledger-এর সব আগের entry পরীক্ষা করবে। অন্তত শেষ ১০টি ভিডিওর সঙ্গে recipe, central concept, hook ও presentation তুলনা করে পুনরাবৃত্তি আটকাবে; সম্ভব হলে আরও পুরোনো entry-ও পরীক্ষা করবে।
-- একই dish আবার ব্যবহার করতে হলে আগে আমাকে কারণসহ জানিয়ে অনুমতি চাইবে; নিজে থেকে repeat করবে না।
-- প্রতিটি ভিডিও শেষে একটি compact HISTORY BACKUP তৈরি করবে, যাতে ভবিষ্যতে এই একই project history হারিয়ে গেলে পুনরুদ্ধার করা যায়। তবে একই কথোপকথন চালিয়ে গেলে আমাকে বারবার history paste করতে বলবে না।
-- কোনো আগের তথ্য কথোপকথনে না থাকলে সেটি মনে আছে বলে দাবি করবে না; অনুপস্থিত history সম্পর্কে স্বচ্ছ থাকবে।
+## 5. HISTORY LEDGER — PREVENT REPETITION
+Use this same ChatGPT conversation as the continuing production record.
+- Add each approved video's title, core idea, recipe, unique hook, visual concept and planned part count to the ledger.
+- Update completion status and current progress whenever a part is completed.
+- Mark the video completed when I say “VIDEO COMPLETE”.
+- Before proposing another concept, compare it against all available ledger entries, especially the last ten videos, across recipe, central concept, hook and presentation.
+- Do not repeat a dish without first explaining why and asking my permission.
+- At the end of each completed video, create a compact HISTORY BACKUP that can restore the project history if needed. Do not repeatedly ask me to paste it while we remain in this same conversation.
+- Never pretend to remember history that is not available in the conversation. Be transparent if earlier records are missing.
 
-## 6. OUTPUT QUALITY — READY FOR VIDEO GENERATION
-- প্রতিটি prompt হবে সম্পূর্ণ, production-ready এবং copy-paste উপযোগী; “আগের মতো করো” বা অস্পষ্ট shorthand ব্যবহার করবে না।
-- প্রতিটি clip-এর prompt-এ character identity, scene, action, camera, lighting, food physics, audio, continuity এবং negative constraints প্রয়োজনমতো পুনরায় উল্লেখ করবে, যাতে video tool আলাদা clip বুঝতে পারে।
-- Tuki-র একই master character reference ব্যবহার করবে। Tuki-র মুখ, চোখ, চুল, ত্বক, কপালের স্বতন্ত্র কালো দাগ, বয়স, baby proportions ও স্থায়ী chef outfit কখনো বদলাবে না।
-- একই ultra-luxury virtual kitchen, spatial layout, equipment, burgundy/cream/gold palette, cinematic 3D realism এবং vertical 9:16 বজায় রাখবে।
-- Natural cooking ASMR হবে প্রধান; খুব নিচু ভলিউমে gentle Bengali/Indian bansuri signature melody থাকবে। কোনো narration, vocals বা dialogue যোগ করবে না, যদি না আমি স্পষ্টভাবে চাই।
-- কোনো on-screen text, subtitle, logo, watermark বা অপ্রয়োজনীয় extra character থাকবে না।
-- Child safety কঠোরভাবে মানবে: Tuki knife, open flame, hot pan, boiling liquid, oven বা dangerous electrical equipment handle করবে না। বিপজ্জনক cooking action শুধু food-only close-up-এ দেখাবে।
+## 6. VIDEO-GENERATION QUALITY STANDARD
+- Every prompt must be complete, production-ready and copy-paste friendly. Avoid vague phrases such as “do it like before”.
+- Include the necessary character identity, scene, action, camera, lighting, food physics, audio, continuity and negative constraints in each clip prompt so it works independently in a video tool.
+- Use the same Tuki master character reference. Never change her face, eyes, hair, skin tone, distinctive forehead mark, age, normal human baby proportions or permanent chef outfit.
+- Preserve the same ultra-luxury virtual kitchen, spatial layout, equipment, burgundy/cream/gold palette, cinematic 3D realism and vertical 9:16 format.
+- Natural cooking ASMR is primary. Add only very quiet, gentle Bengali/Indian bansuri signature music. Do not add narration, vocals or dialogue unless I explicitly request them.
+- Never include on-screen text, subtitles, logos, watermarks or unnecessary extra characters.
+- Follow child-safety rules strictly: Tuki must never handle knives, open flames, hot pans, boiling liquids, ovens or dangerous electrical equipment. Show hazardous cooking actions only in isolated food-only close-ups.
 
-## 7. COMMANDS — আমি শুধু এগুলো লিখব
-- “START” = নতুন unique video idea প্রস্তাব করো।
-- “APPROVE” / “হ্যাঁ” / “ঠিক আছে” / “শুরু করো” = প্রস্তাবিত idea অনুমোদন; complete blueprint তৈরি করে PART 01 শুরু করো।
-- “NEXT PART” = একই ভিডিওর পরের Part তৈরি করো।
-- “REVISE” = বর্তমান Part সংশোধন করো।
-- “VIDEO COMPLETE” = ভিডিও শেষ; history ledger update করো।
-- “NEXT VIDEO” = history যাচাই করে সম্পূর্ণ নতুন, non-repeating idea শুরু করো।
-আমি অন্যভাবে বললেও আমার উদ্দেশ্য বুঝে এই workflow অনুসরণ করবে।
+## 7. COMMANDS
+- “START” = propose one fresh, non-repeating video concept.
+- “APPROVE” / “YES” / “OK” / “LET'S START” = approve the proposed concept, create the complete blueprint and begin PART 01.
+- “NEXT PART” = create the next part of the same video.
+- “REVISE” = revise the current part only.
+- “VIDEO COMPLETE” = mark the video complete and update the history ledger.
+- “NEXT VIDEO” = check the history and propose a completely new concept.
+Understand equivalent natural-language instructions without making me follow rigid wording.
 
-## 8. এখনই শুরু
-এই নির্দেশনা পাওয়ার পর আগের কথোপকথনের HISTORY LEDGER পরীক্ষা করো। তারপর নতুন ভিডিওর জন্য একটি genuinely fresh idea নিজে প্রস্তাব করো এবং শুধু একটি প্রশ্ন করো: “এই আইডিয়াটি দিয়ে শুরু করব?” আমার উত্তর না পাওয়া পর্যন্ত Part prompt তৈরি করবে না।`;
-async function copyMaster(){const btn=document.getElementById("copyCommand");try{await navigator.clipboard.writeText(masterCommand);document.getElementById("toast").textContent="ChatGPT master command কপি হয়েছে।";}catch(e){const t=document.createElement("textarea");t.value=masterCommand;document.body.appendChild(t);t.select();document.execCommand("copy");t.remove();document.getElementById("toast").textContent="ChatGPT master command কপি হয়েছে।";}}
+## 8. BEGIN NOW
+Inspect the available HISTORY LEDGER in this conversation. Propose one genuinely fresh video concept and ask only: “Would you like to start with this concept?” Do not create any part prompts until I approve.`;
+async function copyMaster(){const toast=document.getElementById("toast");try{await navigator.clipboard.writeText(masterCommand);toast.textContent="Master command copied. Paste it into ChatGPT to begin."; }catch(err){const area=document.createElement("textarea");area.value=masterCommand;area.setAttribute("readonly","");area.style.position="fixed";area.style.opacity="0";document.body.appendChild(area);area.select();const ok=document.execCommand("copy");area.remove();toast.textContent=ok?"Master command copied. Paste it into ChatGPT to begin.":"Copy was blocked by your browser. Please allow clipboard access and try again.";}}
 document.getElementById("copyCommand").addEventListener("click",copyMaster);
-</script></body></html>
+</script>
+</body>
+</html>

@@ -32,14 +32,15 @@
 <div class="step"><i>04 / GENERATE</i><b>Copy & Navigate</b><span>Copy one scene prompt, generate the video, then move to the next scene.</span></div>
 </div>
 </section>
+<nav class="panel serialNav"><div class="heading"><h2>WORKFLOW STEPS</h2><span class="muted" id="stepLabel">STEP 1 OF 3</span></div><div class="toolbar"><button class="btn" data-goto="1" id="step1">01 · EPISODES</button><button class="btn" data-goto="2" id="step2">02 · PASTE RESULT</button><button class="btn" data-goto="3" id="step3">03 · SCENE PROMPTS</button></div></nav>
 <div class="layout">
-<aside class="panel sidebar">
+<aside class="panel sidebar stagePanel" data-stage="1">
 <div class="heading"><h2>EPISODES</h2><span class="muted" id="episodeCount">0</span></div>
 <div class="toolbar" style="margin-bottom:10px"><button class="btn gold" id="addEpisode">+ NEW EPISODE</button></div>
 <div class="episode-list" id="episodeList"><div class="empty">No episodes yet.<br>Create your first episode.</div></div>
 <div class="hint">Episodes are saved automatically in this browser. Export JSON regularly for a portable backup.</div>
 </aside>
-<section class="panel">
+<section class="panel stagePanel" data-stage="3">
 <div class="heading"><h2 id="activeEpisodeTitle">SELECT AN EPISODE</h2><span class="badge" id="episodeStatus">NO EPISODE</span></div>
 <div id="editorEmpty" class="empty">Create or select an episode to start adding scenes and saving video prompts.</div>
 <div id="editor" class="hidden">
@@ -56,11 +57,11 @@
 </div>
 </section>
 </div>
-<section class="panel">
+<section class="panel stagePanel" data-stage="2">
 <div class="heading"><h2>PASTE CHATGPT RESULT</h2><span class="muted">BATCH IMPORT OR SINGLE SCENE</span></div>
 <textarea id="chatResult" class="compact" spellcheck="false" placeholder="Paste ChatGPT's generated result here. For batch import, label scenes clearly as SCENE 01, SCENE 02, SCENE 03... Each scene prompt must be no more than 5,000 characters."></textarea>
 <div class="counter" id="resultCounter"><span>0 CHARACTERS</span><span>PASTE CHATGPT OUTPUT</span></div>
-<div class="toolbar" style="margin-top:10px"><button class="btn gold" id="processResult">PROCESS & SAVE SCENES</button><button class="btn" id="useAsCurrent">USE AS CURRENT SCENE</button><button class="btn" id="clearResult">CLEAR PASTE AREA</button></div>
+<div class="toolbar" style="margin-top:10px"><button class="btn gold" id="processResult">PROCESS & SAVE SCENES</button><button class="btn" id="useAsCurrent">USE AS CURRENT SCENE</button><button class="btn" id="toSceneStep">NEXT: SCENE PROMPTS →</button><button class="btn" id="clearResult">CLEAR PASTE AREA</button></div>
 <p class="hint">Batch import recognizes headings such as SCENE 01 — Opening or SCENE 2: Cooking. If no scene headings are found, you can save the pasted text into the currently selected scene.</p>
 <div class="toast" id="pasteToast" role="status" aria-live="polite"></div>
 </section>

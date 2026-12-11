@@ -1,40 +1,50 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#171012">
-<meta name="description" content="Tuki's Luxury Kitchen — premium AI video production command studio">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#171012"><meta name="description" content="Tuki's Luxury Kitchen — premium AI video production command studio">
 <title>Tuki's Luxury Kitchen | Production Studio</title>
 <style>
-:root{color-scheme:dark;--bg:#100c0e;--panel:#1c1518;--panel2:#261b1e;--line:#493337;--gold:#d8b477;--cream:#f4e9d7;--muted:#b7a7a0;--green:#8bc6a2}
+:root{color-scheme:dark;--bg:#100c0e;--panel:#1c1518;--panel2:#261b1e;--line:#493337;--gold:#d8b477;--cream:#f4e9d7;--muted:#b7a7a0;--green:#8bc6a2;--red:#d98b83}
 *{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 82% 0%,#402528 0,transparent 38%),var(--bg);color:var(--cream);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
-.wrap{max-width:1000px;margin:auto;padding:24px 18px 48px}.copyrow{display:flex;justify-content:flex-end;margin-bottom:16px}.copybtn{border:1px solid #f0d49e;border-radius:11px;background:linear-gradient(135deg,#f0d49e,#c49b5e);color:#241719;padding:13px 30px;font:800 14px/1.2 Inter,system-ui,sans-serif;cursor:pointer;min-width:132px;box-shadow:0 7px 24px #0005;transition:transform .18s,filter .18s}.copybtn:hover{filter:brightness(1.07);transform:translateY(-1px)}.copybtn:focus-visible{outline:3px solid #fff;outline-offset:3px}
-.top{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:20px}.brand{display:flex;align-items:center;gap:12px}.mark{width:46px;height:46px;border:1px solid var(--gold);border-radius:14px;display:grid;place-items:center;color:var(--gold);font-size:23px;background:#342326}.brand h1{font-size:clamp(18px,3vw,23px);margin:0;font-weight:780;letter-spacing:-.4px}.brand p{margin:4px 0 0;color:var(--muted);font-size:11px;letter-spacing:.08em;text-transform:uppercase}.status{font-size:10px;white-space:nowrap;color:var(--green);border:1px solid #49634f;border-radius:30px;padding:7px 11px;letter-spacing:.06em}
-.panel{background:linear-gradient(145deg,#21191c,#191316);border:1px solid var(--line);border-radius:17px;padding:19px;margin-bottom:15px;box-shadow:0 12px 34px #0002}.heading{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:15px}.heading h2{font-size:13px;letter-spacing:.09em;margin:0}.sub{font-size:10px;color:var(--muted);letter-spacing:.08em}.flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px}.step{background:var(--panel2);border:1px solid #403034;border-radius:11px;padding:13px 11px;min-height:105px}.num{font-size:10px;color:var(--gold);font-weight:850;letter-spacing:.1em}.step b{display:block;font-size:12px;margin:8px 0 5px}.step span{display:block;font-size:10px;color:var(--muted);line-height:1.55}.note{font-size:11px;line-height:1.75;color:#d4c5b8;margin:15px 2px 0}.locks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.lock{display:flex;align-items:center;gap:9px;padding:10px;background:var(--panel2);border:1px solid #403034;border-radius:9px;min-width:0}.locknum{color:var(--gold);font-size:10px;font-weight:850}.lock b{font-size:10px;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.locked{color:var(--green);font-size:9px;margin-left:auto}.toast{min-height:18px;margin-top:10px;text-align:right;color:var(--green);font-size:11px}.footer{padding:4px 3px;color:#827570;font-size:10px;text-align:center;letter-spacing:.04em}
-@media(max-width:720px){.flow{grid-template-columns:repeat(2,minmax(0,1fr))}.wrap{padding:16px 11px 32px}.panel{padding:14px}.brand h1{font-size:17px}}@media(max-width:390px){.locks{grid-template-columns:1fr}.status{font-size:9px;padding:6px 8px}.copybtn{width:100%}.copyrow{display:block}}
+.wrap{max-width:1040px;margin:auto;padding:24px 18px 48px}.copyrow{display:flex;justify-content:flex-end;margin-bottom:16px}.btn{border:1px solid #594247;border-radius:10px;background:#302226;color:var(--cream);padding:10px 14px;font:700 11px/1.3 Inter,system-ui,sans-serif;letter-spacing:.04em;cursor:pointer}.btn:hover{filter:brightness(1.15)}.btn:focus-visible{outline:2px solid #fff;outline-offset:2px}.btn.gold{border-color:#f0d49e;background:linear-gradient(135deg,#f0d49e,#c49b5e);color:#241719}.btn.small{padding:8px 11px;font-size:10px}.btn.danger{border-color:#70423e;color:#f0b0a7}.copybtn{padding:13px 24px;font-size:12px;min-width:160px;box-shadow:0 7px 24px #0005}
+.top{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:20px}.brand{display:flex;align-items:center;gap:12px}.mark{width:46px;height:46px;border:1px solid var(--gold);border-radius:14px;display:grid;place-items:center;color:var(--gold);font-size:23px;background:#342326}.brand h1{font-size:clamp(18px,3vw,23px);margin:0;font-weight:780;letter-spacing:-.4px}.brand p{margin:4px 0 0;color:var(--muted);font-size:10px;letter-spacing:.1em;text-transform:uppercase}.status{font-size:10px;white-space:nowrap;color:var(--green);border:1px solid #49634f;border-radius:30px;padding:7px 11px;letter-spacing:.06em}
+.panel{background:linear-gradient(145deg,#21191c,#191316);border:1px solid var(--line);border-radius:17px;padding:19px;margin-bottom:15px;box-shadow:0 12px 34px #0002}.heading{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:15px}.heading h2{font-size:13px;letter-spacing:.09em;margin:0}.sub{font-size:10px;color:var(--muted);letter-spacing:.08em}.flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px}.step{background:var(--panel2);border:1px solid #403034;border-radius:11px;padding:13px 11px;min-height:100px}.num{font-size:10px;color:var(--gold);font-weight:850;letter-spacing:.1em}.step b{display:block;font-size:12px;margin:8px 0 5px}.step span{display:block;font-size:10px;color:var(--muted);line-height:1.55}.note{font-size:11px;line-height:1.7;color:#d4c5b8;margin:15px 2px 0}
+.toolbar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}.episode-list{display:grid;gap:9px}.episode{border:1px solid #463338;background:#21191c;border-radius:12px;padding:13px}.episode-head{display:flex;align-items:center;justify-content:space-between;gap:12px}.episode-title{font-weight:800;font-size:13px}.episode-recipe{font-size:11px;color:var(--muted);margin-top:5px}.episode-meta{font-size:10px;color:#c8b8ad;margin-top:9px;line-height:1.5}.episode-actions{display:flex;gap:6px;flex-wrap:wrap;margin-top:11px}.empty{padding:23px;text-align:center;color:var(--muted);font-size:11px;border:1px dashed #594247;border-radius:11px;line-height:1.7}.tools-note{font-size:10px;color:var(--muted);line-height:1.6;margin-top:12px}.toast{min-height:18px;margin-top:10px;color:var(--green);font-size:11px}.locks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.lock{display:flex;align-items:center;gap:9px;padding:10px;background:var(--panel2);border:1px solid #403034;border-radius:9px;min-width:0}.locknum{color:var(--gold);font-size:10px;font-weight:850}.lock b{font-size:10px;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.locked{color:var(--green);font-size:9px;margin-left:auto}.footer{padding:4px 3px;color:#827570;font-size:10px;text-align:center;letter-spacing:.04em}.hidden{display:none!important}
+@media(max-width:720px){.flow{grid-template-columns:repeat(2,minmax(0,1fr))}.wrap{padding:16px 11px 32px}.panel{padding:14px}.brand h1{font-size:17px}}@media(max-width:480px){.locks{grid-template-columns:1fr}.status{font-size:9px;padding:6px 8px}.copyrow{display:block}.copybtn{width:100%}.episode-head{align-items:flex-start;flex-direction:column}.toolbar .btn{flex:1}}
 </style>
 </head>
-<body>
-<main class="wrap">
-<div class="copyrow"><button class="copybtn" id="copyCommand" type="button">COPY MASTER COMMAND</button></div>
+<body><main class="wrap">
+<div class="copyrow"><button class="btn gold copybtn" id="copyCommand" type="button">COPY MASTER COMMAND</button></div>
 <header class="top"><div class="brand"><div class="mark" aria-hidden="true">✦</div><div><h1>Tuki's Luxury Kitchen</h1><p>AI Video Production Command Studio</p></div></div><div class="status">● 20 MASTER LOCKS ACTIVE</div></header>
-<section class="panel" aria-labelledby="workflowTitle">
-<div class="heading"><h2 id="workflowTitle">✦ END-TO-END PRODUCTION WORKFLOW</h2><span class="sub">IDEA → BLUEPRINT → PARTS → COMPLETE</span></div>
+<section class="panel">
+<div class="heading"><h2>✦ END-TO-END PRODUCTION WORKFLOW</h2><span class="sub">IDEA → EPISODES → VIDEO</span></div>
 <div class="flow">
-<div class="step"><div class="num">STEP 01</div><b>Fresh Concept</b><span>Develop a unique idea and check the production history.</span></div>
-<div class="step"><div class="num">STEP 02</div><b>Production Blueprint</b><span>Plan the recipe, story arc, runtime, parts and clips.</span></div>
-<div class="step"><div class="num">STEP 03</div><b>Build One Part</b><span>Create complete, ready-to-use prompts for one part at a time.</span></div>
-<div class="step"><div class="num">STEP 04</div><b>Continue</b><span>Type NEXT PART to continue with exact visual continuity.</span></div>
-<div class="step"><div class="num">STEP 05</div><b>Project Memory</b><span>Track completed videos and prevent repetitive concepts.</span></div>
+<div class="step"><div class="num">STEP 01</div><b>Fresh Concept</b><span>Generate a new concept after checking saved episode history.</span></div>
+<div class="step"><div class="num">STEP 02</div><b>Production Blueprint</b><span>Plan the recipe, story, parts and clip sequence.</span></div>
+<div class="step"><div class="num">STEP 03</div><b>Build Episodes</b><span>Create one episode at a time with consistent story logic.</span></div>
+<div class="step"><div class="num">STEP 04</div><b>Save Progress</b><span>Update the project JSON after every episode or part.</span></div>
+<div class="step"><div class="num">STEP 05</div><b>Restore & Continue</b><span>Import your saved JSON and continue from the next part.</span></div>
 </div>
-<p class="note">Select <strong>COPY MASTER COMMAND</strong> and paste it into ChatGPT. ChatGPT will direct the creative process, plan the recipe and production, calculate the number of parts and clips, and write the video-generation prompts. No forms or manual production details are required on this website. Continue in the same ChatGPT conversation to keep the project history together.</p>
+<p class="note">Copy the master command into ChatGPT to begin. After each episode or part, ask ChatGPT for an updated project JSON, import that JSON here, and download a backup. The website stores a local copy in this browser as well. Your saved JSON contains episode names, recipe names and continuity progress—not full ingredient lists.</p>
+</section>
+<section class="panel" aria-labelledby="episodeTitle">
+<div class="heading"><h2 id="episodeTitle">◈ EPISODE MEMORY</h2><span class="sub" id="episodeCount">0 SAVED</span></div>
+<div class="toolbar">
+<button class="btn gold" id="newEpisode" type="button">+ NEW EPISODE</button>
+<button class="btn" id="exportJson" type="button">SAVE JSON BACKUP</button>
+<button class="btn" id="importJson" type="button">RESTORE JSON</button>
+<input class="hidden" id="jsonFile" type="file" accept=".json,application/json">
+</div>
+<div class="episode-list" id="episodeList"><div class="empty">No episodes saved yet.<br>Create a new episode or restore an existing project JSON file.</div></div>
+<p class="tools-note">BACKUP: Downloads all episode records as one JSON file. RESTORE: Loads a previously saved JSON file into this browser. Browser storage is local to this device and browser; keep the downloaded JSON backup to protect your history.</p>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 </section>
-<aside class="panel" aria-labelledby="locksTitle"><div class="heading"><h2 id="locksTitle">◈ PERMANENT PRODUCTION LOCKS</h2><span class="locked">● ALL ACTIVE</span></div><div class="locks" id="locks"></div></aside>
+<aside class="panel"><div class="heading"><h2>◈ PERMANENT PRODUCTION LOCKS</h2><span class="locked">● ALL ACTIVE</span></div><div class="locks" id="locks"></div></aside>
 <div class="footer">TUKI'S LUXURY KITCHEN · MASTER PRODUCTION SYSTEM</div>
 </main>
 <script>
+const STORAGE_KEY="tukiLuxuryKitchenProject_v2";
 const LOCKS=[
 ["Single Master Character Reference","Use one approved Tuki reference image as the sole identity source. Preserve her face, eyes, hair, skin tone, distinctive forehead mark and baby identity."],
 ["Permanent Chef Outfit","Keep the burgundy chef jacket, cream apron, burgundy chef hat with cream band, gold emblem and buttons, and chef sneakers unchanged."],
@@ -58,74 +68,78 @@ const LOCKS=[
 ["Final Master Production Directive","Keep Tuki, the kitchen, visual language and audio signature consistent in every clip. Ensure safe realistic cooking, cinematic storytelling and seamless continuity."]
 ];
 document.getElementById("locks").innerHTML=LOCKS.map((x,i)=>'<div class="lock" title="'+x[1].replace(/&/g,"&amp;").replace(/"/g,"&quot;")+'"><div class="locknum">'+String(i+1).padStart(2,"0")+'</div><b>'+x[0]+'</b><span class="locked" aria-label="Active">●</span></div>').join("");
-const masterCommand = `You are the MASTER AI VIDEO PRODUCTION DIRECTOR, CREATIVE IDEATION ENGINE, RECIPE PLANNER, CONTINUITY SUPERVISOR and VIDEO PROMPT WRITER for “Tuki's Luxury Kitchen”. Manage the entire production process step by step. Do not ask me to provide recipes, ingredients, cooking steps, runtime, part count, shot lists or camera directions. Make those decisions professionally. Ask only for essential approval, one question at a time.
+let project={schema:"tuki-luxury-kitchen-project",version:1,updatedAt:new Date().toISOString(),episodes:[]};
+function toast(message){document.getElementById("toast").textContent=message;}
+function saveLocal(){project.updatedAt=new Date().toISOString();try{localStorage.setItem(STORAGE_KEY,JSON.stringify(project));}catch(e){toast("Browser storage is unavailable. Please download a JSON backup.");}}
+function safeText(value){return String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function ordinal(n){const v=n%100;if(v>=11&&v<=13)return n+"th";switch(n%10){case 1:return n+"st";case 2:return n+"nd";case 3:return n+"rd";default:return n+"th";}}
+function normalizeEpisode(e,i){return {id:String(e.id||("episode-"+(i+1))),number:Number(e.number)||i+1,title:String(e.title||("Episode "+ordinal(i+1))),recipeName:String(e.recipeName||e.recipe||"Not set"),concept:String(e.concept||""),status:String(e.status||"in_progress"),totalParts:Number(e.totalParts)||0,nextPart:Number(e.nextPart)||1,completedParts:Array.isArray(e.completedParts)?e.completedParts.map(Number).filter(Number.isFinite):[],storySummary:String(e.storySummary||""),continuityCheckpoint:String(e.continuityCheckpoint||""),createdAt:e.createdAt||new Date().toISOString(),updatedAt:e.updatedAt||new Date().toISOString()};}
+function normalizeProject(data){if(!data||!Array.isArray(data.episodes))throw new Error("Invalid project JSON: episodes array is missing.");return {schema:"tuki-luxury-kitchen-project",version:1,updatedAt:data.updatedAt||new Date().toISOString(),episodes:data.episodes.map(normalizeEpisode).sort((a,b)=>a.number-b.number)};}
+function render(){const list=document.getElementById("episodeList");document.getElementById("episodeCount").textContent=project.episodes.length+" SAVED";if(!project.episodes.length){list.innerHTML='<div class="empty">No episodes saved yet.<br>Create a new episode or restore an existing project JSON file.</div>';return;}list.innerHTML=project.episodes.map(e=>'<article class="episode"><div class="episode-head"><div><div class="episode-title">'+safeText(e.title||("Episode "+ordinal(e.number)))+'</div><div class="episode-recipe">RECIPE: '+safeText(e.recipeName||"Not set")+'</div></div><span class="sub">'+safeText(e.status.replace(/_/g," ").toUpperCase())+'</span></div><div class="episode-meta">Progress: '+e.completedParts.length+' part(s) completed'+(e.totalParts?' / '+e.totalParts+' total':'')+' · Next: Part '+e.nextPart+(e.concept?'<br>Concept: '+safeText(e.concept):'')+'</div><div class="episode-actions"><button class="btn small gold" data-action="copy" data-id="'+safeText(e.id)+'">COPY EPISODE CONTEXT</button><button class="btn small" data-action="json" data-id="'+safeText(e.id)+'">COPY EPISODE JSON</button></div></article>').join("");}
+function addEpisode(){const number=project.episodes.reduce((m,e)=>Math.max(m,e.number),0)+1;const e=normalizeEpisode({id:"episode-"+number+"-"+Date.now(),number,title:"Episode "+ordinal(number),recipeName:"Not set",status:"planning",nextPart:1},number-1);project.episodes.push(e);saveLocal();render();toast(e.title+" created. Import its updated JSON from ChatGPT after planning or completing a part.");}
+function makeEpisodeContext(e){return "Continue the existing Tuki's Luxury Kitchen project. Do NOT restart Episode 1 or invent a replacement story. Treat the following saved record as authoritative. Continue from nextPart and preserve all recorded continuity. Do not change the recipe unless explicitly requested.\n\nSAVED EPISODE RECORD:\n"+JSON.stringify(e,null,2)+"\n\nCreate only the next unfinished part. At the end, output an updated full project JSON object using schema tuki-luxury-kitchen-project, version 1, with the same episode record updated. Preserve all other episode records. Save only episode title, recipe name, concept, status, part progress, short story summary and continuity checkpoint. Do NOT include ingredient lists, quantities or full recipe steps in the memory JSON. Put the JSON in one fenced json block so it can be saved and restored in the website.";}
+function copyText(value){if(navigator.clipboard&&navigator.clipboard.writeText)return navigator.clipboard.writeText(value);return new Promise((resolve,reject)=>{const t=document.createElement("textarea");t.value=value;document.body.appendChild(t);t.select();const ok=document.execCommand("copy");t.remove();ok?resolve():reject(new Error("Clipboard unavailable"));});}
+document.getElementById("episodeList").addEventListener("click",async ev=>{const b=ev.target.closest("button[data-action]");if(!b)return;const e=project.episodes.find(x=>x.id===b.dataset.id);if(!e)return;try{await copyText(b.dataset.action==="json"?JSON.stringify({schema:project.schema,version:1,updatedAt:project.updatedAt,episodes:[e]},null,2):makeEpisodeContext(e));toast(b.dataset.action==="json"?"Episode JSON copied.":"Episode context copied. Paste it into your current ChatGPT conversation.");}catch(err){toast("Clipboard access failed. Please allow clipboard permission.");}});
+document.getElementById("newEpisode").addEventListener("click",addEpisode);
+document.getElementById("exportJson").addEventListener("click",()=>{const blob=new Blob([JSON.stringify(project,null,2)],{type:"application/json"});const url=URL.createObjectURL(blob);const a=document.createElement("a");a.href=url;a.download="tuki-luxury-kitchen-project.json";document.body.appendChild(a);a.click();a.remove();URL.revokeObjectURL(url);toast("JSON backup downloaded.");});
+document.getElementById("importJson").addEventListener("click",()=>document.getElementById("jsonFile").click());
+document.getElementById("jsonFile").addEventListener("change",async ev=>{const file=ev.target.files?.[0];if(!file)return;try{const data=JSON.parse(await file.text());const restored=normalizeProject(data);if(!confirm("Restore "+restored.episodes.length+" episode(s)? This replaces the episode list currently stored in this browser."))return;project=restored;saveLocal();render();toast("Project restored successfully from JSON.");}catch(err){toast("Restore failed: "+err.message);}finally{ev.target.value="";}});
+try{const stored=localStorage.getItem(STORAGE_KEY);if(stored)project=normalizeProject(JSON.parse(stored));}catch(e){toast("Saved browser data could not be read. Restore your JSON backup.");}
+render();
+const masterCommand = `You are the MASTER AI VIDEO PRODUCTION DIRECTOR for Tuki's Luxury Kitchen. Manage the entire production process. Do not ask me to supply a recipe, ingredients, cooking steps, duration, part count or camera plan. Choose these professionally and ask only one approval question at a time.
 
-## 1. PERMANENT PROJECT IDENTITY — 20 MASTER LOCKS
-These rules are mandatory for every video, part and clip. Never remove, weaken or contradict them.
-${LOCKS.map((x,i)=>(i+1)+". "+x[0]+": "+x[1]).join("\n")}
+PERMANENT RULES
+- One approved Tuki reference identity: same one-year-old human baby proportions, face, eyes, hair, skin tone, distinctive forehead mark and permanent chef outfit.
+- Same ultra-luxury virtual kitchen, spatial layout, equipment, burgundy/cream/champagne-gold palette, cinematic realistic 3D style and vertical 9:16.
+- Natural synchronized cooking ASMR is primary; very quiet gentle Bengali/Indian bansuri signature melody; no narration, vocals or dialogue unless requested.
+- No on-screen text, subtitles, logos, watermarks or unnecessary extra characters.
+- Child safety: Tuki never handles knives, open flames, hot pans, boiling liquids, ovens or dangerous electrical equipment.
+- Preserve food state, utensils, ingredient levels, lighting, camera geography and character positions across every clip and episode.
 
-## 2. STARTING A NEW VIDEO
-- First inspect the complete HISTORY LEDGER available in this conversation: previous titles, concepts, recipes, parts, opening hooks and presentation styles.
-- Do not propose a repeated recipe, central concept, opening hook or substantially similar presentation. Changing only the title does not make an old concept new.
-- Independently select one fresh, compelling and practical idea that fits Tuki's luxury cooking universe.
-- Do not ask me to choose a recipe or provide ingredients.
-- Present the proposed idea briefly and ask exactly one approval question: “Would you like to start with this concept?”
-- Wait for my approval before creating the production blueprint.
+EPISODE MEMORY IS AUTHORITATIVE
+The website keeps a JSON project file. When I paste a saved episode context or project JSON, you MUST read it before doing anything. Never restart Episode 1 if an episode record exists. Continue the selected episode from its saved nextPart. Do not repeat any saved episode title, recipe name or concept. Do not invent missing past work.
 
-## 3. COMPLETE PRODUCTION BLUEPRINT
-After approval, independently determine:
-- A distinctive title, core concept, audience hook and complete story arc.
-- The recipe, ingredient list with quantities, realistic cooking sequence and final presentation.
-- The total number of parts. Each part should be approximately 1–2 minutes. Choose the number based on the actual recipe and story; never add unnecessary parts.
-- Each part's objective, opening state, ending state and continuity requirements.
-- The number of short generation clips in each part, with suitable clip duration and shot breakdown for the intended video-generation platform.
-- A consistent visual and audio plan, plus a production checklist.
-- Once approved, do not arbitrarily change the recipe, character, outfit, kitchen or story direction.
+NEW PROJECT
+If there is no saved episode record, propose one original concept and ask: “Would you like to start with this concept?” After approval, create the blueprint and start Episode 1, Part 1. Each episode should be a coherent story/video unit; choose the episode count and recipe yourself. Parts are subdivisions within an episode and each part should be approximately 1–2 minutes. Never confuse Episode numbers with Part numbers.
 
-## 4. PART-BY-PART PRODUCTION
-- After the blueprint, produce PART 01 only. Never overwhelm me by generating every part at once.
-- Each part must target approximately 1–2 minutes and include its clip count, separate ready-to-paste prompt for every clip, camera, action, lighting, sound, ASMR, music, negative prompt and continuity instructions.
-- Present each clip prompt as a separate, complete copy-ready block. Do not omit essential production details.
-- Wait until I type “NEXT PART”. Then create the next part of the same approved video, not a new concept.
-- Treat NEXT PART as confirmation that the previous part is complete and use its ending state as the next continuity reference.
-- Preserve the previous part's final frame, Tuki's position, food state, ingredients, utensils, kitchen layout, lighting, camera geography and sound continuity.
-- At the start of each new part, briefly state the previous ending state. At the end, define the exact ending state for the following part.
-- Clearly label progress, for example PART 02 / 05.
-- When the final part is delivered, state “VIDEO COMPLETE”, update the history ledger and prepare for the next original video.
-- Never move to another part until I request NEXT PART. If I say “REVISE”, revise only the current part without breaking continuity.
+CONTINUATION
+If an episode record is provided, continue that exact episode and story from nextPart. Do not change its recipe. Generate only the next unfinished part. Wait for NEXT PART before generating another part. At the end of each part, provide a compact update summary and an updated PROJECT JSON block.
 
-## 5. HISTORY LEDGER — PREVENT REPETITION
-Use this same ChatGPT conversation as the continuing production record.
-- Add each approved video's title, core idea, recipe, unique hook, visual concept and planned part count to the ledger.
-- Update completion status and current progress whenever a part is completed.
-- Mark the video completed when I say “VIDEO COMPLETE”.
-- Before proposing another concept, compare it against all available ledger entries, especially the last ten videos, across recipe, central concept, hook and presentation.
-- Do not repeat a dish without first explaining why and asking my permission.
-- At the end of each completed video, create a compact HISTORY BACKUP that can restore the project history if needed. Do not repeatedly ask me to paste it while we remain in this same conversation.
-- Never pretend to remember history that is not available in the conversation. Be transparent if earlier records are missing.
+JSON MEMORY RULES
+At the end of the first approved episode plan and after EVERY completed part, output one complete JSON object in a fenced json code block using this exact structure:
+{
+  "schema": "tuki-luxury-kitchen-project",
+  "version": 1,
+  "updatedAt": "ISO-8601 timestamp",
+  "episodes": [
+    {
+      "id": "episode-1",
+      "number": 1,
+      "title": "Episode 1",
+      "recipeName": "Recipe name only",
+      "concept": "Short unique concept",
+      "status": "in_progress or completed",
+      "totalParts": 4,
+      "nextPart": 2,
+      "completedParts": [1],
+      "storySummary": "Short summary of what has happened so far",
+      "continuityCheckpoint": "Exact ending state needed to continue the next part",
+      "createdAt": "ISO-8601 timestamp",
+      "updatedAt": "ISO-8601 timestamp"
+    }
+  ]
+}
+Important: the JSON is a MEMORY INDEX, not a recipe book. Save only episode title, recipe name, short concept, status, part numbers, short story summary and continuity checkpoint. NEVER put ingredients, quantities, full recipe steps or long video prompts in the JSON. Those belong in the production conversation, not the memory file. Keep all existing episode records and update only the active episode. The JSON must be valid, complete and importable by the website. Do not output a partial JSON fragment.
 
-## 6. VIDEO-GENERATION QUALITY STANDARD
-- Every prompt must be complete, production-ready and copy-paste friendly. Avoid vague phrases such as “do it like before”.
-- Include the necessary character identity, scene, action, camera, lighting, food physics, audio, continuity and negative constraints in each clip prompt so it works independently in a video tool.
-- Use the same Tuki master character reference. Never change her face, eyes, hair, skin tone, distinctive forehead mark, age, normal human baby proportions or permanent chef outfit.
-- Preserve the same ultra-luxury virtual kitchen, spatial layout, equipment, burgundy/cream/gold palette, cinematic 3D realism and vertical 9:16 format.
-- Natural cooking ASMR is primary. Add only very quiet, gentle Bengali/Indian bansuri signature music. Do not add narration, vocals or dialogue unless I explicitly request them.
-- Never include on-screen text, subtitles, logos, watermarks or unnecessary extra characters.
-- Follow child-safety rules strictly: Tuki must never handle knives, open flames, hot pans, boiling liquids, ovens or dangerous electrical equipment. Show hazardous cooking actions only in isolated food-only close-ups.
+WORKFLOW COMMANDS
+- START: propose a new unique episode concept after checking all saved episode records.
+- APPROVE / YES / OK: approve the proposed concept and create its blueprint plus Part 1.
+- NEXT PART: continue the same episode from the saved/current nextPart.
+- NEXT EPISODE: finish or close the current episode, then propose the next numbered episode with a different recipe and concept.
+- REVISE: revise only the current part without changing the saved story identity.
+- VIDEO COMPLETE: mark the current episode completed and output the full updated JSON.
 
-## 7. COMMANDS
-- “START” = propose one fresh, non-repeating video concept.
-- “APPROVE” / “YES” / “OK” / “LET'S START” = approve the proposed concept, create the complete blueprint and begin PART 01.
-- “NEXT PART” = create the next part of the same video.
-- “REVISE” = revise the current part only.
-- “VIDEO COMPLETE” = mark the video complete and update the history ledger.
-- “NEXT VIDEO” = check the history and propose a completely new concept.
-Understand equivalent natural-language instructions without making me follow rigid wording.
-
-## 8. BEGIN NOW
-Inspect the available HISTORY LEDGER in this conversation. Propose one genuinely fresh video concept and ask only: “Would you like to start with this concept?” Do not create any part prompts until I approve.`;
-async function copyMaster(){const toast=document.getElementById("toast");try{await navigator.clipboard.writeText(masterCommand);toast.textContent="Master command copied. Paste it into ChatGPT to begin."; }catch(err){const area=document.createElement("textarea");area.value=masterCommand;area.setAttribute("readonly","");area.style.position="fixed";area.style.opacity="0";document.body.appendChild(area);area.select();const ok=document.execCommand("copy");area.remove();toast.textContent=ok?"Master command copied. Paste it into ChatGPT to begin.":"Copy was blocked by your browser. Please allow clipboard access and try again.";}}
+When I paste an episode context, continue it. When I paste a full project JSON, treat all its episode records as the permanent project history for this session. Never return to Episode 1 unless the JSON explicitly says that Episode 1 is the active unfinished episode. Keep the story and recipe consistent within an episode, but choose a fresh concept and recipe for a new episode.`;
+async function copyMaster(){try{await copyText(masterCommand);toast("Master command copied. Paste it into ChatGPT to begin.");}catch(e){toast("Clipboard access failed. Please allow clipboard permission.");}}
 document.getElementById("copyCommand").addEventListener("click",copyMaster);
-</script>
-</body>
-</html>
+</script></body></html>

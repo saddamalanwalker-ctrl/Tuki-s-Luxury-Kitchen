@@ -156,6 +156,20 @@ input::placeholder,textarea::placeholder{color:#696969}
 .tabs .active:hover{background:#363636!important;border-color:#555!important}
 #copyBreakdown{background:#18181b!important;border:1px solid #3f3f46!important;color:#e4e4e7!important}
 #copyBreakdown:hover{background:#242428!important;border-color:#5a5a63!important}
+
+/* VIDEO PROMPT: keep only the compact copy-command control */
+.scene-editor .workbox:has(#copyVideoCommand) > .hint,
+.scene-editor .workbox:has(#copyVideoCommand) #pasteVideo,
+.scene-editor .workbox:has(#copyVideoCommand) #clearVideo,
+.scene-editor .workbox:has(#copyVideoCommand) #videoPromptBox,
+.scene-editor .workbox:has(#copyVideoCommand) #videoPromptCount,
+.scene-editor .workbox:has(#copyVideoCommand) > .toolbar{display:none!important}
+.scene-editor .workbox:has(#copyVideoCommand){padding:8px 10px}
+.scene-editor .workbox:has(#copyVideoCommand) .subhead{margin:4px 0 7px}
+.scene-editor .workbox:has(#copyVideoCommand) .paste-actions-top{margin:0;padding:0;border:0;background:transparent;border-radius:0;display:flex;justify-content:flex-start}
+#copyVideoCommand{flex:0 0 auto!important;width:auto!important;min-height:32px!important;padding:6px 10px!important;font-size:9px!important;line-height:1.2!important;border-radius:7px!important;white-space:nowrap}
+@media(max-width:680px){#copyVideoCommand{min-height:30px!important;padding:6px 9px!important;font-size:8px!important}}
+
 </style></head><body><main class="wrap">
 <header class="top"><div class="brand"><div><h1>Tuki's Luxury Kitchen</h1><p>ULTRA-REALISTIC COOKING · ASMR · TEXT TO VIDEO</p></div></div><div class="statusgroup"><div class="status">KITCHEN & STYLE LOCKED</div><button class="btn copylock" id="copyRecipeStarter" type="button">COPY RECIPE STARTER</button></div></header>
 <section class="panel"><div class="episodebar"><select id="episodeSelect" aria-label="Choose episode"></select><button class="btn gold" id="addEpisode">＋ NEW EPISODE</button><div class="tabs"><button class="btn active" data-view="story">STORY</button><button class="btn" data-view="studio">SCENES</button></div></div>

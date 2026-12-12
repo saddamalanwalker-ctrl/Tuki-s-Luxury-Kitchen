@@ -69,83 +69,89 @@ textarea.small{min-height:120px}
 }
 
 
-/* CLEAN PHONE DARK MODE + CHATGPT-STYLE BLUE ACCENT */
-:root{
-  color-scheme:dark;
-  --bg:#121212;
-  --panel:#1b1b1b;
-  --panel2:#242424;
-  --line:#333333;
-  --gold:#3b82f6;
-  --cream:#f5f5f5;
-  --muted:#a3a3a3;
-  --green:#bfdbfe;
-  --red:#fca5a5;
-}
-html{background:#121212;color-scheme:dark}
-body{background:#121212!important;color:#f5f5f5}
-.mark{border-color:#3b82f6;color:#93c5fd;background:#1b1b1b}
-.brand p,.muted,.hint,.fieldlabel,.prompt-count,.footer{color:#a3a3a3}
-.status{color:#bfdbfe;border-color:#294b7a;background:#17263d}
-.copylock{border-color:#3b82f6;color:#bfdbfe}
-.panel{background:#1b1b1b!important;border-color:#333333;box-shadow:0 2px 12px #00000040}
+/* MONOCHROME BLACK STUDIO THEME — premium, restrained, consistent */
+:root{color-scheme:dark;--bg:#080808;--panel:#111111;--panel2:#191919;--line:#292929;--gold:#e5e5e5;--cream:#f5f5f5;--muted:#929292;--green:#d4d4d4;--red:#d6a0a0}
+html{background:#080808;color-scheme:dark}
+body{background:#080808!important;color:#f5f5f5}
+.wrap{background:transparent}
+.mark{border-color:#3a3a3a;color:#f0f0f0;background:#111}
+.brand p,.muted,.hint,.fieldlabel,.prompt-count,.footer{color:#929292}
+.status{color:#dedede;border-color:#353535;background:#151515}
+.copylock{border-color:#484848;color:#ededed}
+.panel{background:#111!important;border-color:#292929;box-shadow:0 3px 18px #0009}
 .heading h2,.scene-head h3{color:#f5f5f5}
-.btn{background:#252525;border-color:#3a3a3a;color:#f5f5f5}
-.btn.gold,.tabs .active{background:#3b82f6;border-color:#3b82f6;color:#ffffff}
-.btn.gold:hover,.tabs .active:hover{background:#2563eb;border-color:#2563eb}
-.btn.red{color:#fca5a5;border-color:#713f46}
-.btn:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid #3b82f6;outline-offset:2px}
-.fieldlabel{color:#d4d4d4}
-input[type=text],input[type=number],textarea,select{background:#121212;border-color:#3a3a3a;color:#f5f5f5}
-input::placeholder,textarea::placeholder{color:#737373}
-.episodebar select{background:#242424;border-color:#3a3a3a;color:#f5f5f5}
-.scene-item{background:#242424;border-color:#383838;color:#f5f5f5}
-.scene-item.active{border-color:#3b82f6;background:#17263d}
-.scene-item span{color:#a3a3a3}
-.divider{border-color:#333333}
-.subhead{color:#93c5fd}
-.workbox,.pastebox{background:#191919;border-color:#383838}
-.workbox summary,.pastebox summary{color:#93c5fd}
-.paste-card-head{background:#242424;border-color:#3a3a3a}
-.paste-card-title{color:#bfdbfe}
-.paper-paste{background:#252525!important;color:#f5f5f5!important;border-color:#3b82f6!important;box-shadow:0 2px 0 #1d4ed8,0 4px 10px #00000055}
-.paste-actions-top,.pastebox-connected{background:#191919;border-color:#383838}
+.btn{background:#1b1b1b;border-color:#353535;color:#f2f2f2}
+.btn.gold,.tabs .active{background:#e8e8e8;border-color:#e8e8e8;color:#090909}
+.btn.gold:hover,.tabs .active:hover{background:#fff;border-color:#fff;color:#000}
+.btn.red{color:#d6a0a0;border-color:#543b3b;background:#211919}
+.btn:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid #bdbdbd;outline-offset:2px}
+.fieldlabel{color:#d0d0d0}
+input[type=text],input[type=number],textarea,select{background:#090909;border-color:#343434;color:#f5f5f5}
+input::placeholder,textarea::placeholder{color:#696969}
+.episodebar select{background:#191919;border-color:#353535;color:#f5f5f5}
+.scene-item{background:#171717;border-color:#303030;color:#f5f5f5}
+.scene-item.active{border-color:#777;background:#242424}
+.scene-item span{color:#929292}
+.divider{border-color:#292929}
+.subhead{color:#dedede}
+.workbox,.pastebox{background:#101010;border-color:#303030}
+.workbox summary,.pastebox summary{color:#e2e2e2}
+.paste-card-head{background:#1b1b1b;border-color:#353535}
+.paste-card-title{color:#f0f0f0}
+.paper-paste{background:#242424!important;color:#f5f5f5!important;border-color:#555!important;box-shadow:0 2px 0 #080808,0 4px 10px #0008}
+.paste-actions-top,.pastebox-connected{background:#101010;border-color:#303030}
 .character-display{color:#f5f5f5;text-shadow:none}
-.character-display small{color:#bfdbfe}
-.neon-action-icon{filter:drop-shadow(0 0 4px #3b82f655);color:#60a5fa}
+.character-display small{color:#a8a8a8}
+.neon-action-icon{filter:none;color:#d0d0d0}
 .neon-action-icon path,.neon-action-icon rect{stroke:currentColor}
-.toast{color:#bfdbfe}
-.toast.notice,#actionToast{background:#17263d;border-color:#315b91;color:#dbeafe}
-.empty{border-color:#3a3a3a;color:#a3a3a3}
-.library-row{background:#242424;border-color:#383838}
-.backup{background:#1b1b1b;border-color:#333333}
+.toast{color:#dedede}
+.toast.notice,#actionToast{background:#202020;border-color:#444;color:#f3f3f3}
+.empty{border-color:#353535;color:#929292}
+.library-row{background:#191919;border-color:#303030}
+.backup{background:#101010;border-color:#303030;box-shadow:0 8px 26px #0008}
 .save-head h2{color:#f5f5f5}
-.autosave-pill{background:#17263d;border-color:#294b7a;color:#bfdbfe}
-.saved-locally{background:#242424;border-color:#383838}
-.saved-locally b{color:#e5e5e5}
-.save-action{background:#252525;border-color:#3a3a3a;color:#f5f5f5}
-.save-action span{color:#a3a3a3}
-.save-action-primary{background:#3b82f6;border-color:#3b82f6;color:#ffffff}
-.save-action-primary span{color:#ffffff}
-.save-action-danger{color:#fca5a5;border-color:#713f46}
-.save-action:hover{background:#303030;border-color:#525252}
-.save-action-primary:hover{background:#2563eb;border-color:#2563eb}
-.save-action-danger:hover{background:#382326;border-color:#8b4a52}
-.save-action:focus-visible{outline:2px solid #3b82f6;outline-offset:2px}
-.result-copy{border-color:#3b82f6;color:#bfdbfe}
-.character-display small,.prompt-count strong{color:#bfdbfe}
+.autosave-pill{background:#1a1a1a;border-color:#3a3a3a;color:#dedede}
+.save-dot{background:#d0d0d0;box-shadow:0 0 8px #ffffff55}
+.autosave-pill.is-saving .save-dot{background:#a0a0a0;box-shadow:0 0 8px #ffffff44}
+.autosave-pill.is-error{border-color:#654242;color:#e0b0b0;background:#211717}
+.autosave-pill.is-error .save-dot{background:#d6a0a0;box-shadow:0 0 8px #d6a0a066}
+.saved-locally{background:#191919;border-color:#333}
+.saved-check{background:#292929;color:#f1f1f1;border:1px solid #444}
+.saved-locally b{color:#e8e8e8}
+.saved-locally.save-error{border-color:#654242;background:#211717}
+.saved-locally.save-error .saved-check{background:#382424;color:#e7b8b8}
+.saved-locally.save-error b{color:#e7b8b8}
+.save-actions{gap:7px}
+.save-action{background:#1b1b1b;border-color:#383838;color:#ededed;min-height:48px;border-radius:10px;display:flex;flex-direction:column;gap:5px;padding:8px 5px;font-size:10px;letter-spacing:.015em}
+.save-icon{width:17px;height:17px;display:block;fill:none;stroke:#d0d0d0;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.save-action .save-label{font-size:10px;line-height:1.1;color:#ededed;font-weight:700}
+.save-action-primary{background:#292929;border-color:#555;color:#fff}
+.save-action-primary .save-icon{stroke:#fff}
+.save-action-primary .save-label{color:#fff}
+.save-action-danger{color:#d6a0a0;border-color:#493333;background:#1c1515}
+.save-action-danger .save-icon{stroke:#d6a0a0}
+.save-action:hover{background:#303030;border-color:#666}
+.save-action-primary:hover{background:#383838;border-color:#777}
+.save-action-danger:hover{background:#2b1d1d;border-color:#755050}
+.save-action:focus-visible{outline:2px solid #bdbdbd;outline-offset:2px}
+.result-copy{border-color:#555;color:#ededed}
+.character-display small,.prompt-count strong{color:#e0e0e0}
 @media(max-width:680px){
-  html,body{background:#121212!important}
-  .panel{background:#1b1b1b!important}
-  .paste-card-head,.paste-actions-top{background:#242424}
-  .pastebox-connected{background:#191919}
+ html,body{background:#080808!important}
+ .panel{background:#111!important}
+ .paste-card-head,.paste-actions-top{background:#1b1b1b}
+ .pastebox-connected{background:#101010}
+ .save-actions{gap:4px}
+ .save-action{min-height:45px;padding:7px 2px;gap:4px}
+ .save-icon{width:16px;height:16px}
+ .save-action .save-label{font-size:clamp(7px,2.1vw,9px)}
 }
 </style></head><body><main class="wrap">
 <header class="top"><div class="brand"><div><h1>Tuki's Luxury Kitchen</h1><p>ULTRA-REALISTIC COOKING · ASMR · TEXT TO VIDEO</p></div></div><div class="statusgroup"><div class="status">KITCHEN & STYLE LOCKED</div><button class="btn copylock" id="copyRecipeStarter" type="button">COPY RECIPE STARTER</button></div></header>
 <section class="panel"><div class="episodebar"><select id="episodeSelect" aria-label="Choose episode"></select><button class="btn gold" id="addEpisode">＋ NEW EPISODE</button><div class="tabs"><button class="btn active" data-view="story">STORY</button><button class="btn" data-view="studio">SCENES</button></div></div>
 <div class="view active" id="storyView"><div class="heading"><h2>EPISODE STORY</h2><span class="muted" id="episodeLabel">Episode 01</span></div><details class="workbox"><summary>STYLE LOCK</summary><div class="two"><div><label class="fieldlabel" for="sceneDuration">SCENE DURATION (SECONDS)</label><select id="sceneDuration"><option value="1">1 second</option><option value="2">2 seconds</option><option value="3">3 seconds</option><option value="4">4 seconds</option><option value="5">5 seconds</option><option value="6">6 seconds</option><option value="7">7 seconds</option><option value="8">8 seconds</option><option value="9">9 seconds</option><option value="10">10 seconds</option><option value="11">11 seconds</option><option value="12">12 seconds</option><option value="13">13 seconds</option><option value="14">14 seconds</option><option value="15" selected>15 seconds</option></select></div><div><label class="fieldlabel" for="videoRatio">VIDEO ASPECT RATIO</label><select id="videoRatio"><option value="9:16">9:16 · Vertical</option><option value="16:9">16:9 · Landscape</option><option value="1:1">1:1 · Square</option><option value="4:5">4:5 · Portrait</option><option value="21:9">21:9 · Cinematic</option></select></div></div><p class="hint">Choose a scene duration from 1 to 15 seconds and your preferred aspect ratio. These settings are saved automatically and inserted into every generated command.</p><p class="hint">NO CHARACTERS OR CHARACTER REFERENCE IMAGES. No identifiable person, face, body, child or recurring human character. Anonymous adult cook's hands and forearms may appear only when essential for physically realistic food preparation; never show a face or identifiable person. Generate the entire video directly from English text prompts only. The final video prompt MUST contain 5,000 CHARACTERS OR FEWER, including spaces and line breaks. Count the complete final prompt before responding; if it is over 5,000 characters, shorten it while preserving the essential scene instructions until it is within the limit. Never output more than 5,000 characters. The complete video must contain NO spoken language: no Bangla, no English, no other language, no dialogue, no voice, no narration, no singing, no whispering and no speech-like sounds. All prompts and all generated video direction must be in ENGLISH ONLY. There is no Bangla-language video option. Do not generate spoken language of any kind. No subtitles, captions, titles, labels, readable writing, logos or watermark. Premium ultra-realistic live-action food cinematography using the selected aspect ratio. Lock the same luxury kitchen environment, counters, appliances, cookware, materials, lighting, color palette and camera geography across scenes. Prioritize extreme macro food detail, physically accurate ingredient movement, realistic cooking processes, natural steam, sizzling, oil behavior, textures, browning, doneness and elegant plating. Audio must be rich, layered, fully natural and synchronized to the visible action. Use authentic production sound and natural kitchen ambience only; absolutely no music or soundtrack. Audio must contain no voice or speech of any kind. Audio examples: authentic kitchen room tone, running and dripping water, ingredient handling, chopping and slicing sounds from food-only close-ups, mixing, whisking, stirring, seasoning, oil heating, realistic sizzling, bubbling, frying, gentle steam and cookware contact, plating and serving sounds. Use only believable real-world production sound recorded close to the action, with subtle natural kitchen ambience underneath. No music, no artificial cinematic whooshes, no synthetic sound effects, no exaggerated or repetitive loops. Avoid cartoon, animation, synthetic CGI appearance or artificial-looking food.</p></details><p class="hint">Send the command to ChatGPT, then paste the complete scene breakdown below.</p><div class="paste-pair"><div class="paste-column"><div class="paste-card-head"><span class="paste-card-title">STORY</span><div class="paste-actions paste-actions-top"><button class="btn paste-btn paper-paste" id="pasteStory" type="button">PASTE</button><button class="btn red clear-btn hidden" id="clearStory" type="button">CLEAR</button></div></div><details class="workbox pastebox pastebox-connected" id="storyBox"><summary><span class="character-display" id="storyCharacterCount">0 <small>CHARACTERS</small></span></summary><textarea id="storyInput" placeholder="Use the PASTE button to insert the full episode story..." readonly></textarea></details></div><div class="paste-column"><div class="paste-card-head"><span class="paste-card-title">BREAKDOWN</span><div class="paste-actions paste-actions-top"><button class="btn paste-btn paper-paste" id="pasteBreakdown" type="button">PASTE</button><button class="btn red clear-btn hidden" id="clearBreakdown" type="button">CLEAR</button></div></div><details class="workbox pastebox pastebox-connected" id="breakdownBox"><summary><span class="character-display" id="breakdownCharacterCount">0 <small>CHARACTERS</small></span></summary><textarea id="sceneBreakdown" class="small" placeholder="Use the PASTE button to insert the scene breakdown..." readonly></textarea></details></div></div><div class="toolbar story-actions" style="margin-top:9px"><button class="btn gold" id="copyBreakdown">① COPY SCENE BREAKDOWN</button><button class="btn gold" id="processScenes">② BUILD SCENES</button><button class="btn" id="goStudio">OPEN STUDIO →</button></div><p class="hint">Scenes are created automatically from numbered headings.</p><div class="toast" id="storyToast"></div></div>
 <div class="view" id="studioView"><div class="heading"><h2>Scene Studio</h2><span class="muted">ONE VIDEO PROMPT AT A TIME</span></div><div class="scene-layout"><aside class="scene-list" id="sceneList"></aside><div class="scene-editor"><div id="studioEmpty" class="empty">Build scenes from the story first.</div><div id="studioEditor" class="hidden"><div class="scene-head"><h2 id="sceneHeading" style="font-size:14px;margin:0"></h2><span class="muted" id="scenePosition"></span></div><label class="fieldlabel" for="sceneStory">SCENE ACTION & RECIPE</label><textarea id="sceneStory" class="small" readonly></textarea><div class="workbox"><div class="subhead">③ VIDEO PROMPT</div><p class="hint">Send the command to ChatGPT, then paste its final video prompt below.</p><div class="paste-actions paste-actions-top"><button class="btn gold" id="copyVideoCommand">COPY VIDEO PROMPT COMMAND</button><button class="btn paste-btn" id="pasteVideo" type="button">PASTE</button><button class="btn red clear-btn" id="clearVideo" type="button">CLEAR</button></div><details class="pastebox pastebox-connected" id="videoPromptBox"><summary><span class="character-display" id="videoCharacterCount">0 <small>CHARACTERS</small></span></summary><textarea id="videoPrompt" maxlength="5000" placeholder="Use the PASTE button to insert the final video prompt..." readonly></textarea></details><div class="prompt-count" id="videoPromptCount" aria-live="polite">Scene video prompt: <strong>0 / 5,000 characters</strong></div><div class="toolbar" style="margin-top:8px"><button class="btn" id="copyVideo">COPY PROMPT</button><button class="btn gold" id="saveAll">SAVE</button></div></div><div class="toolbar bottom-nav" style="margin-top:10px"><button class="btn" id="prevScene">← PREV</button><button class="btn" id="nextScene">NEXT →</button></div><div class="toast" id="studioToast"></div></div></div></div></div></section>
-<section class="backup save-backup" aria-label="Save and Backup"><div class="save-head"><h2>SAVE &amp; BACKUP</h2><span class="autosave-pill" id="autosaveStatus"><span class="save-dot"></span><span id="autosaveStatusText">Auto Save · Ready</span></span></div><div class="saved-locally" id="savedLocally"><span class="saved-check">✓</span><b>Saved locally</b></div><div class="save-actions"><button class="save-action" id="saveSceneLocal" type="button"><span>↓</span> Scene</button><button class="save-action" id="saveAllLocal" type="button"><span>↓</span> All</button><button class="save-action" id="loadLocal" type="button"><span>↧</span> Load</button><button class="save-action save-action-primary" id="exportAll" type="button"><span>⬆</span> Backup</button><button class="save-action" id="importBtn" type="button"><span>↻</span> Restore</button><button class="save-action save-action-danger" id="clearAll" type="button"><span>↺</span> Reset</button><input id="jsonFile" class="hidden" type="file" accept=".json,application/json"></div></section>
+<section class="backup save-backup" aria-label="Save and Backup"><div class="save-head"><h2>SAVE &amp; BACKUP</h2><span class="autosave-pill" id="autosaveStatus"><span class="save-dot"></span><span id="autosaveStatusText">Auto Save · Ready</span></span></div><div class="saved-locally" id="savedLocally"><span class="saved-check">✓</span><b>Saved locally</b></div><div class="save-actions"><button class="save-action" id="saveSceneLocal" type="button"><svg class="save-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4.5h11l3 3V20H5z"/><path d="M8 4.5v5h8v-5M8 20v-6h8v6"/></svg><span class="save-label">Scene</span></button><button class="save-action" id="saveAllLocal" type="button"><svg class="save-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7.5 12 3l8 4.5v9L12 21l-8-4.5z"/><path d="m4.5 7.7 7.5 4.4 7.5-4.4M12 12v9"/></svg><span class="save-label">All</span></button><button class="save-action" id="loadLocal" type="button"><svg class="save-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4"/><path d="M5 16v4h14v-4"/></svg><span class="save-label">Load</span></button><button class="save-action save-action-primary" id="exportAll" type="button"><svg class="save-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3m-4 4 4-4 4 4"/><path d="M5 14v6h14v-6"/></svg><span class="save-label">Backup</span></button><button class="save-action" id="importBtn" type="button"><svg class="save-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4"/><path d="M5 16v4h14v-4"/></svg><span class="save-label">Restore</span></button><button class="save-action save-action-danger" id="clearAll" type="button"><svg class="save-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3m-9 0 1 13h10l1-13M10 11v5m4-5v5"/></svg><span class="save-label">Reset</span></button><input id="jsonFile" class="hidden" type="file" accept=".json,application/json"></div></section>
 <div class="footer">TUKI’S LUXURY KITCHEN · AUTO-SAVED WORKSPACE</div></main><div id="actionToast" role="status" aria-live="polite"></div>
 <script>(function(){"use strict";
 const $=id=>document.getElementById(id),KEY="tukiLuxuryKitchenWorkflow_v4";let toastTimer,inlineToastTimer;function notify(message){const el=$("actionToast");el.textContent=message;el.classList.add("show");const active=document.querySelector(".view.active");const inline=active?.id==="storyView"?$("storyToast"):$("studioToast");if(inline){inline.textContent=message;inline.classList.add("notice");clearTimeout(inlineToastTimer);inlineToastTimer=setTimeout(()=>{inline.textContent="";inline.classList.remove("notice")},6500)}clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove("show"),4800)}let db={schema:"tuki-luxury-kitchen",version:4,episodes:[]},eid=null,sid=null;

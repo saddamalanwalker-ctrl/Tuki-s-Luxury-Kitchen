@@ -178,6 +178,65 @@ border-radius:9px;color:#ededed!important;box-shadow:none!important;cursor:point
 #copyBreakdown:disabled{opacity:.65!important;cursor:wait!important}
 #storyToast.notice{display:flex;align-items:center;min-height:38px;padding:9px 12px;border:1px solid #527d5d;border-radius:9px;background:#1d3024;color:#dff8e5;font-weight:700;line-height:1.45}
 
+
+/* PREMIUM HEADER — monochrome glass, silver hierarchy */
+.top{
+ position:relative;isolation:isolate;display:flex;align-items:center;justify-content:space-between;gap:18px;
+ margin:0 0 15px;padding:20px 22px;border:1px solid rgba(255,255,255,.13);border-radius:16px;
+ background:linear-gradient(135deg,rgba(255,255,255,.075),rgba(255,255,255,.018) 48%,rgba(255,255,255,.045));
+ box-shadow:0 12px 34px rgba(0,0,0,.42),inset 0 1px 0 rgba(255,255,255,.10);
+ backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)
+}
+.top:before{content:"";position:absolute;inset:0 auto 0 0;width:2px;border-radius:16px 0 0 16px;background:linear-gradient(180deg,#fff,rgba(255,255,255,.12));opacity:.75}
+.brand{min-width:0;gap:0}
+.brand h1{
+ font-size:clamp(23px,3vw,29px);font-weight:750;letter-spacing:-.055em;line-height:1.12;
+ background:linear-gradient(180deg,#fff 0%,#dedee2 48%,#929299 100%);
+ -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+ text-shadow:0 5px 22px rgba(255,255,255,.07)
+}
+.brand p{margin-top:8px;color:#929299;font-size:9px;font-weight:650;letter-spacing:.19em;line-height:1.6}
+.statusgroup{gap:9px;flex-wrap:wrap;justify-content:flex-end}
+.status{display:inline-flex;align-items:center;gap:7px;padding:8px 11px;background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.14);border-radius:999px;color:#d8d8dc;font-size:9px;font-weight:700;letter-spacing:.08em;white-space:nowrap}
+.status:before{content:"";width:6px;height:6px;border-radius:50%;background:#e5e5e8;box-shadow:0 0 7px rgba(255,255,255,.45)}
+.copylock{
+ min-height:38px;padding:9px 13px;border:1px solid rgba(255,255,255,.22);border-top-color:rgba(255,255,255,.38);
+ border-radius:9px;background:linear-gradient(180deg,rgba(255,255,255,.105),rgba(255,255,255,.025));
+ color:#f1f1f3;font-size:9px;font-weight:750;letter-spacing:.075em;
+ box-shadow:0 5px 18px rgba(0,0,0,.38),0 0 13px rgba(255,255,255,.045);
+ backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);transition:background .2s,border-color .2s,box-shadow .2s
+}
+.copylock:hover{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.4);box-shadow:0 0 17px rgba(255,255,255,.09)}
+/* Episode selector and navigation become a quiet secondary header row */
+.episodebar{
+ position:relative;padding:10px;margin:0 0 15px;border:1px solid rgba(255,255,255,.105);border-radius:12px;
+ background:linear-gradient(135deg,rgba(255,255,255,.045),rgba(255,255,255,.012));
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.045)
+}
+.episodebar select,.episodebar #addEpisode,.episodebar .tabs .btn{min-height:39px;border-radius:8px}
+.episodebar select{border-color:#38383d;background:rgba(8,8,8,.78)}
+.episodebar #addEpisode{border-color:#48484e;background:linear-gradient(180deg,#303034,#202024)!important;color:#f0f0f2!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.10)}
+.episodebar #addEpisode:hover{background:#38383d!important;border-color:#66666d!important}
+.episodebar .tabs .btn{background:rgba(255,255,255,.035);border-color:rgba(255,255,255,.11);color:#bdbdc2}
+.episodebar .tabs .btn.active{background:linear-gradient(180deg,#3a3a40,#29292e)!important;border-color:#66666e!important;color:#fff!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 2px 9px #0006!important}
+@media(max-width:680px){
+ .top{align-items:stretch;gap:13px;padding:17px 15px;margin-bottom:12px;border-radius:14px}
+ .brand h1{font-size:clamp(22px,6vw,27px);line-height:1.15}
+ .brand p{font-size:8px;letter-spacing:.13em;margin-top:7px}
+ .statusgroup{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:7px}
+ .status{justify-content:center;white-space:normal;text-align:center;padding:9px 7px;font-size:8px}
+ .copylock{min-height:38px;padding:8px 9px;font-size:8px}
+ .episodebar{padding:8px;gap:6px;margin-bottom:12px}
+ .episodebar select,.episodebar #addEpisode,.episodebar .tabs .btn{min-height:38px}
+}
+@media(max-width:390px){
+ .top{padding:15px 12px}
+ .brand h1{font-size:21px}
+ .brand p{font-size:7px;letter-spacing:.105em}
+ .statusgroup{grid-template-columns:minmax(0,1fr) auto}
+ .copylock{font-size:7px;padding:8px 7px}
+}
+
 </style></head><body><main class="wrap">
 <header class="top"><div class="brand"><div><h1>Tuki's Luxury Kitchen</h1><p>ULTRA-REALISTIC COOKING · ASMR · TEXT TO VIDEO</p></div></div><div class="statusgroup"><div class="status">KITCHEN & STYLE LOCKED</div><button class="btn copylock" id="copyRecipeStarter" type="button">COPY RECIPE STARTER</button></div></header>
 <section class="panel"><div class="episodebar"><select id="episodeSelect" aria-label="Choose episode"></select><button class="btn gold" id="addEpisode">＋ NEW EPISODE</button><div class="tabs"><button class="btn active" data-view="story">STORY</button><button class="btn" data-view="studio">SCENES</button></div></div>

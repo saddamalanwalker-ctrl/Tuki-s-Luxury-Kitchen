@@ -146,6 +146,16 @@ input::placeholder,textarea::placeholder{color:#696969}
  .save-icon{width:16px;height:16px}
  .save-action .save-label{font-size:clamp(7px,2.1vw,9px)}
 }
+
+/* SOFT AMBER + SLATE ACTION BUTTONS */
+.btn.gold{background:#29251e!important;border-color:#675332!important;color:#ead9b8!important}
+.btn.gold:hover{background:#383023!important;border-color:#8a7045!important;color:#fff0d0!important}
+#addEpisode,#processScenes{background:#3a3020!important;border-color:#78613a!important;color:#f0dfbd!important;box-shadow:inset 0 1px 0 #ffffff0a,0 2px 8px #0006}
+#addEpisode:hover,#processScenes:hover{background:#493b26!important;border-color:#9a7a49!important}
+.tabs .active{background:#27272a!important;border:1px solid #52525b!important;color:#fff!important;box-shadow:inset 0 1px 0 #ffffff0a}
+.tabs .active:hover{background:#303036!important;border-color:#686873!important}
+#copyBreakdown{background:#18181b!important;border:1px solid #3f3f46!important;color:#e4e4e7!important}
+#copyBreakdown:hover{background:#242428!important;border-color:#5a5a63!important}
 </style></head><body><main class="wrap">
 <header class="top"><div class="brand"><div><h1>Tuki's Luxury Kitchen</h1><p>ULTRA-REALISTIC COOKING · ASMR · TEXT TO VIDEO</p></div></div><div class="statusgroup"><div class="status">KITCHEN & STYLE LOCKED</div><button class="btn copylock" id="copyRecipeStarter" type="button">COPY RECIPE STARTER</button></div></header>
 <section class="panel"><div class="episodebar"><select id="episodeSelect" aria-label="Choose episode"></select><button class="btn gold" id="addEpisode">＋ NEW EPISODE</button><div class="tabs"><button class="btn active" data-view="story">STORY</button><button class="btn" data-view="studio">SCENES</button></div></div>

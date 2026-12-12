@@ -69,6 +69,100 @@ textarea.small{min-height:120px}
 .scene-item{padding:10px 7px;font-size:9px}
 .toolbar .btn{font-size:9px}
 }
+
+/* PREMIUM RESPONSIVE REDESIGN — desktop */
+@media(min-width:681px){
+  body{background:radial-gradient(ellipse at 12% -8%,#563236 0,transparent 34%),radial-gradient(ellipse at 100% 28%,#302024 0,transparent 30%),#100c0e}
+  .wrap{max-width:1240px;padding:30px 28px 90px}
+  .top{margin-bottom:22px;gap:22px}
+  .brand h1{font-size:25px;letter-spacing:-.045em}
+  .brand p{font-size:10px;letter-spacing:.16em}
+  .statusgroup{gap:10px}
+  .status{font-size:10px;padding:9px 13px;letter-spacing:.07em}
+  .copylock{font-size:10px;padding:10px 15px}
+  .panel{padding:24px;margin-bottom:18px;border-radius:19px;box-shadow:0 18px 55px #0005,inset 0 1px #ffffff08}
+  .episodebar{gap:12px;margin-bottom:18px}
+  .episodebar select{max-width:420px}
+  .tabs{width:min(420px,100%);padding:5px;gap:5px;border:1px solid #493337;border-radius:13px;background:#151012;margin-bottom:22px}
+  .tabs .btn{border-color:transparent;background:transparent;min-height:43px}
+  .tabs .active{border-radius:9px;box-shadow:0 4px 15px #0004}
+  .heading{margin-bottom:18px}
+  .heading h2{font-size:14px;letter-spacing:.1em}
+  .fieldlabel{font-size:10px;letter-spacing:.1em;margin-top:17px}
+  input[type=text],input[type=number],textarea,select{border-radius:11px;padding:13px 14px}
+  .btn{transition:transform .18s ease,border-color .18s ease,filter .18s ease,box-shadow .18s ease}
+  .btn:hover{transform:translateY(-1px);border-color:var(--gold);filter:brightness(1.08);box-shadow:0 5px 16px #0004}
+  .btn.gold:hover{filter:brightness(1.06)}
+  .workbox,.pastebox{border-radius:13px;padding:14px 15px}
+  .paste-actions-top{padding:12px 14px 0}
+  .pastebox-connected{padding:11px 15px}
+  .character-display{font-size:28px}
+  .scene-layout{grid-template-columns:245px minmax(0,1fr);gap:18px}
+  .scene-list{gap:9px;max-height:72vh;overflow:auto;padding-right:4px}
+  .scene-item{padding:13px 14px;border-radius:12px;font-size:12px;transition:background .18s,border-color .18s,transform .18s}
+  .scene-item:hover{border-color:#a98250;background:#302326;transform:translateX(2px)}
+  .scene-item.active{box-shadow:inset 3px 0 var(--gold),0 5px 18px #0003}
+  .scene-item span{font-size:10px;line-height:1.5}
+  .scene-editor{border:1px solid #403034;border-radius:15px;padding:18px;background:#17121466}
+  .scene-head{margin-bottom:13px}
+  .toolbar{gap:10px}
+  .toolbar .btn{min-height:43px}
+  .footer{padding-top:32px}
+}
+/* PREMIUM RESPONSIVE REDESIGN — mobile */
+@media(max-width:680px){
+  .wrap{padding:12px 11px 88px}
+  .top{gap:10px;margin-bottom:12px}
+  .brand{padding:4px 2px}
+  .brand h1{font-size:clamp(20px,5.8vw,24px);letter-spacing:-.055em}
+  .brand p{font-size:8px;letter-spacing:.105em}
+  .statusgroup{grid-template-columns:minmax(0,1fr) auto;gap:7px}
+  .status{display:flex;align-items:center;justify-content:center;min-height:39px;padding:8px 9px;font-size:8px;letter-spacing:.055em}
+  .copylock{min-height:39px;padding:8px 10px;font-size:8px;letter-spacing:.04em}
+  .panel{padding:12px 10px;border-radius:15px;background:linear-gradient(155deg,#241a1e,#171214 72%);box-shadow:0 12px 30px #0004}
+  .episodebar{gap:7px}
+  .episodebar select{border-radius:10px;min-height:42px}
+  .episodebar .btn{min-height:42px;border-radius:10px}
+  .tabs{position:sticky;top:7px;z-index:30;padding:5px;gap:6px;border:1px solid #60464a;border-radius:13px;background:#171113ed;backdrop-filter:blur(14px);box-shadow:0 7px 20px #0006}
+  .tabs .btn{min-height:42px;border-radius:9px;font-size:10px;letter-spacing:.09em}
+  .heading{align-items:center}
+  .heading h2{font-size:11px;letter-spacing:.09em}
+  .fieldlabel{font-size:9px;letter-spacing:.1em}
+  input[type=text],input[type=number],textarea,select{border-color:#60474b;background:#100d0f;border-radius:11px}
+  textarea{min-height:185px}
+  .workbox,.pastebox{border-color:#4c383d;border-radius:12px;background:#191416}
+  .paste-actions-top{padding:9px 9px 0;border-color:#60474b;background:#191416}
+  .paste-actions .btn{min-height:39px;border-radius:9px;font-size:9px}
+  .paste-actions .paste-btn,.paste-actions .clear-btn{flex-basis:70px}
+  .pastebox-connected{padding:8px 10px;background:#191416}
+  .pastebox-connected summary{min-height:39px}
+  .character-display{font-size:23px!important;letter-spacing:-.04em}
+  .character-display small{font-size:8px;letter-spacing:.14em}
+  .toolbar .btn{border-radius:10px;min-height:43px}
+  #processScenes{box-shadow:0 5px 16px #0004}
+  .scene-list{padding:2px}
+  .scene-item{border-radius:11px;background:linear-gradient(145deg,#292023,#1d1719);border-color:#4b373c;min-height:58px}
+  .scene-item.active{border-color:var(--gold);box-shadow:inset 3px 0 var(--gold),0 4px 12px #0004}
+  .scene-editor{padding:12px 10px;border:1px solid #4c383d;border-radius:13px;background:#171214}
+  .scene-head{align-items:center}
+  #sceneHeading{letter-spacing:-.02em}
+  .subhead{letter-spacing:.1em}
+  .prompt-count{padding:7px 9px;border-radius:8px;background:#21191c}
+  .toast.notice{border-radius:10px}
+  .backup{border-radius:13px;background:#171214}
+  .footer{letter-spacing:.015em}
+}
+@media(max-width:390px){
+  .wrap{padding-left:8px;padding-right:8px}
+  .panel{padding:10px 8px}
+  .brand h1{font-size:19px}
+  .status{font-size:7px}
+  .copylock{font-size:7px;padding-left:8px;padding-right:8px}
+  .paste-actions .paste-btn,.paste-actions .clear-btn{flex-basis:62px}
+  .paste-actions .btn{padding-left:6px;padding-right:6px;font-size:8px}
+  .character-display{font-size:21px!important}
+}
+
 </style></head><body><main class="wrap">
 <header class="top"><div class="brand"><div><h1>Tuki's Luxury Kitchen</h1><p>ULTRA-REALISTIC COOKING · ASMR · TEXT TO VIDEO</p></div></div><div class="statusgroup"><div class="status">KITCHEN & STYLE LOCKED</div><button class="btn copylock" id="copyRecipeStarter" type="button">COPY RECIPE STARTER</button></div></header>
 <section class="panel"><div class="episodebar"><select id="episodeSelect" aria-label="Choose episode"></select><button class="btn gold" id="addEpisode">＋ NEW EPISODE</button></div><div class="tabs"><button class="btn active" data-view="story">STORY</button><button class="btn" data-view="studio">SCENES</button></div>

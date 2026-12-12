@@ -237,6 +237,35 @@ border-radius:9px;color:#ededed!important;box-shadow:none!important;cursor:point
  .copylock{font-size:7px;padding:8px 7px}
 }
 
+
+/* SLIM MONOCHROME HEADER — even border, compact spacing */
+.top{
+ padding:10px 20px!important;min-height:0!important;gap:14px!important;
+ border:1px solid rgba(255,255,255,.08)!important;border-radius:10px!important;
+ background:linear-gradient(180deg,#111 0%,#090909 100%)!important;
+ box-shadow:0 4px 20px rgba(0,0,0,.6)!important;
+}
+.top:before{display:none!important;content:none!important}
+.brand h1{font-size:18px!important;line-height:1.2!important;letter-spacing:-.025em!important;margin:0!important}
+.brand p{margin-top:2px!important;font-size:9px!important;letter-spacing:1.4px!important;line-height:1.35!important;color:#6e6e77!important}
+.status{padding:5px 10px!important;font-size:9px!important;gap:6px!important;border-color:rgba(255,255,255,.1)!important;background:rgba(255,255,255,.03)!important}
+.status:before{width:5px!important;height:5px!important}
+.copylock{min-height:30px!important;padding:7px 11px!important;font-size:9px!important;letter-spacing:.035em!important;border-radius:7px!important;background:rgba(255,255,255,.05)!important;border:1px solid rgba(255,255,255,.18)!important;box-shadow:none!important}
+.copylock:hover{background:rgba(255,255,255,.12)!important;border-color:rgba(255,255,255,.35)!important;box-shadow:none!important}
+@media(max-width:680px){
+ .top{padding:10px 13px!important;gap:9px!important}
+ .brand h1{font-size:18px!important}
+ .brand p{font-size:8px!important;letter-spacing:1px!important}
+ .status{padding:5px 7px!important;font-size:8px!important}
+ .copylock{min-height:29px!important;padding:6px 8px!important;font-size:8px!important}
+}
+@media(max-width:390px){
+ .top{padding:9px 11px!important}
+ .brand h1{font-size:17px!important}
+ .brand p{font-size:7px!important;letter-spacing:.8px!important}
+ .copylock{font-size:7px!important;padding:6px 7px!important}
+}
+
 </style></head><body><main class="wrap">
 <header class="top"><div class="brand"><div><h1>Tuki's Luxury Kitchen</h1><p>ULTRA-REALISTIC COOKING · ASMR · TEXT TO VIDEO</p></div></div><div class="statusgroup"><div class="status">KITCHEN & STYLE LOCKED</div><button class="btn copylock" id="copyRecipeStarter" type="button">COPY RECIPE STARTER</button></div></header>
 <section class="panel"><div class="episodebar"><select id="episodeSelect" aria-label="Choose episode"></select><button class="btn gold" id="addEpisode">＋ NEW EPISODE</button><div class="tabs"><button class="btn active" data-view="story">STORY</button><button class="btn" data-view="studio">SCENES</button></div></div>
